@@ -6,7 +6,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: Discutimos los detalles iniciales del modelo de nuestro proyecto, creando así el Modelo de Dominio, escribimos de forma inicial los requisitos funcionales y no funcionales e investigamos las tecnologías que nos podrían servir para desarrollar las funcionalidades del proyecto, como las aplicaciones 'RAG' y el 'Lang Chain'.
 
 - Qué haremos la próxima semana?
 
