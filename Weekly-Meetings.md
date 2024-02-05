@@ -6,7 +6,7 @@
 
 > Miguel: .
 
-> Sebastián: Discutimos los detalles iniciales del modelo de nuestro proyecto, creando así el Modelo de Dominio, escribimos de forma inicial los requisitos funcionales y no funcionales e investigamos las tecnologías que nos podrían servir para desarrollar las funcionalidades del proyecto, como las aplicaciones 'RAG' y el 'Lang Chain'.
+> Sebastián: - We discussed the initial details of our project model, thus creating the Domain Model. We initially wrote the functional and non-functional requirements. We investigated the technologies that could be used to develop the project's functionalities, such as the 'RAG' and 'Lang Chain' applications.
 
 - Qué haremos la próxima semana?
 
