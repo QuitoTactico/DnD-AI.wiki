@@ -1,6 +1,6 @@
 # Week 1
 
-- Qué hicimos esta semana?
+- What did we do last week?
 
 > Esteban: Creamos el repositorio y ahora hacemos su wiki. También terminamos su modelo de dominio.
 
@@ -10,7 +10,7 @@
 We wrote the functional and non-functional requirements in a initial way. 
 We investigated the technologies that could be used to develop the project's functionalities, such as the 'RAG' and 'Lang Chain' applications.
 
-- Qué haremos la próxima semana?
+- What will we do this week?
 
 > Esteban:
 
@@ -19,7 +19,7 @@ We investigated the technologies that could be used to develop the project's fun
 > Sebastián: I will write 5 or 6 requirements in the requeriment format and type them in the github project wiki.
 I will start learning and investigating more about Lang Chain and RAG technologies.
 
-- Han habido contratiempos?
+- Did we have any setbacks?
 > Esteban: Las responsabilidades en el resto de materias no me dejaron darle el tiempo que hubiera querido a la planeación del proyecto
 
 > Miguel: .
