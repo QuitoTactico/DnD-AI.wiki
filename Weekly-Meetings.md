@@ -24,7 +24,7 @@ I will start learning and investigating more about Lang Chain and RAG technologi
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: I had problems trying to figure out if the monster and character stats should be taken separately from its original table.
 
 
 
