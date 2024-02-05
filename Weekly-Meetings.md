@@ -5,3 +5,6 @@
 - Qué haremos la próxima semana?
 
 - Han habido contratiempos?
+
+
+# Week 2
