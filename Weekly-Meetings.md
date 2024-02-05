@@ -12,11 +12,9 @@ We investigated the technologies that could be used to develop the project's fun
 
 - Qué haremos la próxima semana?
 
-> Esteban: I will write 5 or 6 requirements in the requeriment format and type them in the github project wiki.
-I will start learning and investigating more about Lang Chain and RAG technologies.
+> Esteban:
 
-> Miguel: I will write 5 or 6 requirements in the requeriment format and type them in the github project wiki.
-I will start learning and investigating more about Lang Chain and RAG technologies
+> Miguel: 
 
 > Sebastián: I will write 5 or 6 requirements in the requeriment format and type them in the github project wiki.
 I will start learning and investigating more about Lang Chain and RAG technologies.
