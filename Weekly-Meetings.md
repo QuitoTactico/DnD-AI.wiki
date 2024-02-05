@@ -26,7 +26,7 @@ I will start learning and investigating more about Lang Chain and RAG technologi
 
 > Sebastián: I had problems trying to figure out if the monster and character stats should be taken separately from its original table.
 
-![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/3d64c1e0-01ed-4d1b-ada6-e4cb0d9d9b2d)
+![Captura de pantalla (176)](https://github.com/QuitoTactico/DnD-AI/assets/99926526/684be785-f5fb-4213-80ff-dd9f62a9fac4)
 
 
 # Week 2
