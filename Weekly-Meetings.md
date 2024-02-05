@@ -1,7 +1,7 @@
-# Semana 1
+# Week 1
 
-- qué hicimos esta semana
+- Qué hicimos esta semana?
 
-- qué haremos la próxima semana
+- Qué haremos la próxima semana?
 
-- han habido contratiempos?
+- Han habido contratiempos?
