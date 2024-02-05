@@ -2,6 +2,8 @@
 
 - Qué hicimos esta semana?
 
+> Esteban: Creamos el repositorio y ahora hacemos su wiki
+
 - Qué haremos la próxima semana?
 
 - Han habido contratiempos?
