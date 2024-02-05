@@ -16,7 +16,7 @@ We investigated the technologies that could be used to develop the project's fun
 
 > Miguel: 
 
-> Sebastián: I will write 5 or 6 requirements in the requeriment format and type them in the github project wiki.
+> Sebastián: I will write the first five requirements in the requeriment format and type them in the github project wiki.
 I will start learning and investigating more about Lang Chain and RAG technologies.
 
 - Did we have any setbacks?
