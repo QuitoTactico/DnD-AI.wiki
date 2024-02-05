@@ -1,3 +1,2 @@
-(Example) AI Generated image of a game scene:
-
-![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/fcababfa-c1dc-4420-93f7-53236df3a6f0)
+Week 1 Meeting in Teams
+(https://drive.google.com/file/d/1B6YR8UqQBys8O7PfmY_aPzX-zB8TbYvf/view?usp=sharing)
