@@ -2,33 +2,28 @@
 
 - What did we do last week?
 
-> Esteban: Creamos el repositorio y ahora hacemos su wiki. También terminamos su modelo de dominio.
+> Esteban: We created the repository and are now working on its wiki. We also completed its domain model.
 
-> Miguel: Planteamos el modelo en un tablero ayudándonos de chatgpt para entender el funcionamiento del juego y pensar como lo traduciriamos a la aplicación
+> Miguel: We outlined the model on a board, using ChatGPT to understand the game's mechanics and think about how we would translate it into the application.
 
-> Sebastián: We discussed the initial details of our project model, thus creating the Domain Model. 
-We wrote the functional and non-functional requirements in a initial way. 
-We investigated the technologies that could be used to develop the project's functionalities, such as the 'RAG' and 'Lang Chain' applications.
+> Sebastián: We discussed the initial details of our project model, leading to the creation of the Domain Model. We drafted functional and non-functional requirements in an initial manner. We explored technologies that could be used to develop the project's functionalities, such as the 'RAG' and 'Lang Chain' applications.
 
 - What will we do this week?
 
-> Esteban: Investigar sobre las tecnologías que nos recomendó el profesor
+> Esteban: Research the technologies recommended by the professor.
 
-> Miguel: Investigar mejor las herramientas de django para poder empezar a programar el mínimo producto viable
+> Miguel: Further research Django tools to start programming the minimum viable product.
 
-> Sebastián: I will write the first five requirements in the requeriment format and type them in the github project wiki.
-I will start learning and investigating more about Lang Chain and RAG technologies.
+> Sebastián: I will write the first five requirements in the requirement format and input them into the GitHub project wiki. I will also begin learning and investigating more about Lang Chain and RAG technologies.
 
 - Did we have any setbacks?
-> Esteban: Las responsabilidades en el resto de materias no me dejaron darle el tiempo que hubiera querido a la planeación del proyecto
 
-> Miguel: Actividades del grupo estudiantil me tomaron mucho tiempo de la semana y me hubiera gustado avanzar mas
+> Esteban: Responsibilities in other subjects prevented me from dedicating as much time to project planning as I would have liked.
 
-> Sebastián: I had problems trying to figure out if the monster and character stats should be taken separately from its original table.
+> Miguel: Activities from the student group took up a significant amount of my time during the week, and I would have liked to make more progress.
+
+> Sebastián: I encountered difficulties trying to determine whether monster and character stats should be extracted separately from their original table.
 
 - [Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/2c38eb90-0ee6-48b8-ab82-1d181174340f)
-
-
-
 
 # Week 2
