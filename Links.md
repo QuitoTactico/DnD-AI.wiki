@@ -17,3 +17,12 @@
 # References and libraries
 
 `Django` https://www.djangoproject.com/
+
+# Another possibilities
+
+![Imagen de WhatsApp 2024-01-29 a las 02 35 27_ff6dcddf](https://github.com/QuitoTactico/DnD-AI/assets/99926526/cf3bd7fc-c316-468d-9f05-16cec5c50bc3)
+
+![Imagen de WhatsApp 2024-01-29 a las 02 37 24_d9d24a98](https://github.com/QuitoTactico/DnD-AI/assets/99926526/176bb111-9d1f-41ed-b204-739da43c0bb2)
+
+![Imagen de WhatsApp 2024-01-29 a las 02 39 49_822603ca](https://github.com/QuitoTactico/DnD-AI/assets/99926526/41d55c20-3c11-4866-a9ee-9e92efebb8f7)
+
