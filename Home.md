@@ -4,7 +4,7 @@ DnD AI is a comprehensive game assistant service for Dungeons and Dragons player
 
 Is a service for role-like games players who has to take care of the management and creation of the game by themselves, usually manually. It is called 'DnD AI' and is a game assistant that benefits Dungeons and Dragons players and other games alike. Unlike 'AI Dungeon' our service not only take care of the creation of the world and characters information by text input but also uses AI to improve the experience by generating images of the characters and scenes of the story. Our service also has an integrated grid-based map to see the players and monsters ubication in any time. 
 
-## Project by:
+## Created by:
 - Esteban Vergara Giraldo
 - Miguel Angel Cock Cano
 - Sebastian Salazar Osorio
