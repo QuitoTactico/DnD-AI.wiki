@@ -27,3 +27,57 @@
 - [Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/2c38eb90-0ee6-48b8-ab82-1d181174340f)
 
 # Week 2
+
+- What did we do last week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- Did we have any setbacks?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- What will we do this week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+
+---
+
+
+# Week #
+
+- What did we do last week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- Did we have any setbacks?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- What will we do this week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
