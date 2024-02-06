@@ -4,7 +4,7 @@
 
 > Esteban: Creamos el repositorio y ahora hacemos su wiki. También terminamos su modelo de dominio.
 
-> Miguel: .
+> Miguel: Planteamos el modelo en un tablero ayudándonos de chatgpt para entender el funcionamiento del juego y pensar como lo traduciriamos a la aplicación
 
 > Sebastián: We discussed the initial details of our project model, thus creating the Domain Model. 
 We wrote the functional and non-functional requirements in a initial way. 
@@ -12,9 +12,9 @@ We investigated the technologies that could be used to develop the project's fun
 
 - What will we do this week?
 
-> Esteban:
+> Esteban: Investigar sobre las tecnologías que nos recomendó el profesor
 
-> Miguel: 
+> Miguel: Investigar mejor las herramientas de django para poder empezar a programar el mínimo producto viable
 
 > Sebastián: I will write the first five requirements in the requeriment format and type them in the github project wiki.
 I will start learning and investigating more about Lang Chain and RAG technologies.
@@ -22,7 +22,7 @@ I will start learning and investigating more about Lang Chain and RAG technologi
 - Did we have any setbacks?
 > Esteban: Las responsabilidades en el resto de materias no me dejaron darle el tiempo que hubiera querido a la planeación del proyecto
 
-> Miguel: .
+> Miguel: Actividades del grupo estudiantil me tomaron mucho tiempo de la semana y me hubiera gustado avanzar mas
 
 > Sebastián: I had problems trying to figure out if the monster and character stats should be taken separately from its original table.
 
