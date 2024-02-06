@@ -56,7 +56,7 @@
 ---
 
 
-# Plantilla
+# Template
 
 - What did we do last week?
 
