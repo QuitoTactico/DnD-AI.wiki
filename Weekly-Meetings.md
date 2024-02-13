@@ -52,6 +52,9 @@
 
 > Sebastián: .
 
+[Meeting photo link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/6234142b-2133-41b4-893d-b136e6373b7f)
+
+
 # Week 3
 
 - What did we do last week?
