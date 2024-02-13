@@ -4,6 +4,8 @@
 
 `Our wiki (idk why would you need it because you are there, but...):` https://github.com/QuitoTactico/DnD-AI/wiki
 
+`Our project/backlog:` https://github.com/users/QuitoTactico/projects/1
+
 `Our requirements template:` https://eafit-my.sharepoint.com/:x:/g/personal/evergarag_eafit_edu_co/EdNP_KPvuDRCjatOqoVA_LQB_OsYikAim0qav7mBgs7WYw?e=Zp1eJF
 
 `Product vision board` https://www.canva.com/design/DAF7-C28LYU/pQEs_34zP89EPkM18Gn7ng/view?utm_content=DAF7-C28LYU&utm_campaign=designshare&utm_medium=link&utm_source=editor `Second link:` https://www.canva.com/design/DAF7-C28LYU/SL3fuM4sabWRWLK1mp2oaA/edit?utm_content=DAF7-C28LYU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton
