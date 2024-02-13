@@ -34,7 +34,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: We discussed the requeriments that were going to be developed and distributed them. I redacted them and put them in the github project back log.
 
 - Did we have any setbacks?
 
@@ -42,7 +42,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: No, last week I didn't have any setbacks at all.
 
 - What will we do this week?
 
@@ -50,7 +50,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: This week I will review and discuss with my group about the first deliverable and also investigate about the technologies that we are going to use.
 
 [Meeting photo link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/6234142b-2133-41b4-893d-b136e6373b7f)
 
