@@ -30,6 +30,32 @@
 
 - What did we do last week?
 
+> Esteban: I've learn about django projects.
+
+> Miguel: .
+
+> Sebastián: .
+
+- Did we have any setbacks?
+
+> Esteban: Not really
+
+> Miguel: .
+
+> Sebastián: .
+
+- What will we do this week?
+
+> Esteban: My part of the requeriments, we need to put them in the template
+
+> Miguel: .
+
+> Sebastián: .
+
+# Week 3
+
+- What did we do last week?
+
 > Esteban: .
 
 > Miguel: .
