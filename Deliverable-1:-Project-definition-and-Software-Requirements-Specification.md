@@ -121,7 +121,7 @@ As such, users do not require any prior experience or knowledge to utilize DnD A
 ## 3.1. External Interfaces
 
 ## 3.2. Functions
-FR01.  The session system must use the same play session that has been used previously everytime, until that campaign finishes 
+FR01. If the player wants to do certain actions, the dice roller must output an integer number between 1 and 20, so the action can or cannot be done, the action efectiveness also could be affected by the dice output. 
 
 FR02. At the end of every non-battle turn the campaign generator must redact the next situation that happens in the campaign using AI,  writing the things that happens after the action is taken.  Also being coherent with the past situations, actions and initial story.
 
@@ -163,7 +163,7 @@ FR20. At the start of a game, the session system must enforce the user to start 
 
 ## 3.3. Usability Requeriments
 
-UR01. If the player wants to do certain actions, the dice roller must output an integer number between 1 and 20, so the action can or cannot be done, the action efectiveness also could be affected by the dice output. 
+UR01.  The session system must use the same play session that has been used previously everytime, until that campaign finishes 
 
 UR02. At the start of a game, the campaign generator must create three possible initial stories. At least one of them must be logic enough to be usable in the campaign, so the player can select it. 
 
@@ -176,6 +176,16 @@ UR05. When the campaign goal has been fulfilled, the campaign generator must rec
 UR06. In a battle, the battle calculator must recognice when a monster or a player is dead so the battle can finish and the player can continue doing actions in the campaign, or the game is finished if he dies. 
 
 ## 3.4. Performance Requeriments
+
+PR01. In an important scene, the image generator shall  generate the illustration of that scene the most accurately possible  within 5 seconds
+
+PR02. The system must function fast and without interrumptions regardless the amount of sessions being played at the same time 
+
+PR03. After an user takes action, the system must query and send the information of the story of the actual campaign to the AI  so it knows how to continue the story coherently. 
+
+PR04. When a player attacks a monster, the system  shall  reflect  the damage inflicted and sustained in the most efficient way possible so the data updates quickly, fluently and correctly. This way, the game experience can be logic and playable.
+
+PR05. At the start of the campaign, if the player wants different options of story, the story generator shall  provide them new stories and worlds to choose within 10 seconds.
 
 ## 3.5. Logical Database Requeriments
 
