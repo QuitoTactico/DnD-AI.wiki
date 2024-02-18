@@ -21,7 +21,7 @@
     - [5.1. Project (Backlog)](#51-project-backlog)
     - [5.2. Weekly Meetings](#52-weekly-meetings)
     - [5.3. Report Retrospective](#53-report-retrospective)
-    - [5.4. Class Assignments](54-class-assignments)
+    - [5.4. Class Assignments](#54-class-assignments)
 
 # 1. Introduction
 
