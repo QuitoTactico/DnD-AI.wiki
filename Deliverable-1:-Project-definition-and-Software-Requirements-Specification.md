@@ -89,6 +89,31 @@ As such, users do not require any prior experience or knowledge to utilize DnD A
 
 ## 1.4. Definitions
 
+- `AI (Artificial Intelligence):` Technology that enables machines to perform tasks that typically require human intelligence.
+- `API (Application Programming Interface):` Set of rules allowing interaction between different software applications or components.
+- `Authentication:` The process of verifying the identity of users or systems attempting to access the project, ensuring security.
+- `Authorization:` Defines the permissions and access levels granted to authenticated users, contributing to a secure environment.
+- `Campaign (DnD):` A series of connected adventures and narrative elements forming a larger story arc in Dungeons and Dragons.
+- `Cloud Deploy:` The process of deploying and hosting applications or services on cloud infrastructure, providing scalability.
+- `Console:` Gaming platform or electronic device designed to run video games.
+- `Dall-E:` Artificial intelligence model developed by OpenAI to generate images based on textual descriptions.
+- `Database:` A structured collection of data that the project utilizes for storing, retrieving, and managing information.
+- `Django:` High-level web framework for Python that encourages rapid development and clean, pragmatic design.
+- `Git:` Distributed version control system for tracking changes in source code during software development.
+- `GitHub:` Web-based platform for version control and collaborative software development using Git.
+- `HTTP (Hypertext Transfer Protocol):` Protocol for transmitting data over the internet.
+- `Host:` A computer or system that provides services to other connected devices on a network.
+- `Input:` Data or commands provided to a system, often through devices like keyboards, mouse, or other input interfaces.
+- `Logging:` Recording events, actions, or errors within the project for debugging, monitoring, and analysis.
+- `Middleware:` Acts as a bridge between different components of the project, facilitating communication and data exchange.
+- `OpenAI:` Artificial intelligence research company that develops technologies such as GPT (Generative Pre-trained Transformer).
+- `Python:` High-level programming language known for its readability and versatility.
+- `Races (DnD):` Different fantasy species or groups of characters with unique traits and abilities in Dungeons and Dragons.
+- `Role (DnD):` The character's function or purpose in a particular context, often referring to designated responsibilities or behavior in games or social situations.
+- `Routing:` Defines how the project directs incoming requests to the appropriate endpoints or functions.
+- `Session:` A period of interaction between a user and a system, often involving the exchange of information or data in a specific time frame.
+- `Stats (Character and Monster Stats) (DnD):` Statistical data describing the abilities and characteristics of characters or monsters in role-playing games.
+
 # 2. References
 
 # 3. Specific Requeriments
