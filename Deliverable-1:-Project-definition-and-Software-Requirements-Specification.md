@@ -18,6 +18,10 @@
     - [3.6. Design Constraints](#36-design-constraints)
 - [4. Video](#4-video)
 - [5. Project Management](#5-project-management)
+    - [5.1. Project (Backlog)](#51-project-backlog)
+    - [5.2. Weekly Meetings](#52-weekly-meetings)
+    - [5.3. Report Retrospective](#53-report-retrospective)
+    - [5.4. Class Assignments](54-class-assignments)
 
 # 1. Introduction
 
@@ -143,3 +147,39 @@ DR05. After the character is created, the database shall save the character's ow
 # 4. Video
 
 # 5. Project Management
+
+## 5.1. Project (Backlog)
+https://github.com/users/QuitoTactico/projects/1
+
+## 5.2. Weekly Meetings
+https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
+
+## 5.3. Report Retrospective
+
+- What should we continue to do (best practices)?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- What should we start doing (process improvements)?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- What should we stop doing (process problems and bottlenecks)?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+
+## 5.4. Class Assignments
+https://github.com/QuitoTactico/DnD-AI/wiki/Class-Activities,-Diagrams-and-Models
