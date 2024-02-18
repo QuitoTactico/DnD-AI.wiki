@@ -70,12 +70,73 @@ As such, users do not require any prior experience or knowledge to utilize DnD A
 ## 3.1. External Interfaces
 
 ## 3.2. Functions
+FR01.  The session system must use the same play session that has been used previously everytime, until that campaign finishes 
+
+FR02. At the end of every non-battle turn the campaign generator must redact the next situation that happens in the campaign using AI,  writing the things that happens after the action is taken.  Also being coherent with the past situations, actions and initial story.
+
+FR03.  The map visualizer shall show functional actions and dialogues  at the designated squares so the players can interact with them 
+
+FR04. At the start of a game, the character creator shall help the player to create its character  bringing him the options to fully customize its appearence and to select his statistics (stats) according to a points system 
+
+FR05.  The player interface could show an AI generated illustration of the character  after the player has chosen its appearence. 
+
+FR06.  The player Interface must show the player's actual stats   
+
+FR07. When the player executes an "epic scene", the interface shall show an AI generated image of that "epic" scene. An "epic" scene is when a player attacks a monster for the first time, or when he finds a chest.
+
+FR08. When a turn ends, the interface's console must show the current situation in the campaign, enabling it to progress.  (It could be like "then, he was capable to open the door")  
+
+FR09. In the start of a turn, the interface's console must show the avaliable recommended actions that the player can execute.  Besides they are recommended actions, the player can do almost anything they want (if his character and skills let him to do so), because thats the heart of the game, the creativity. 
+
+FR10. In the start of a game, the interface's console should show at least three different initial histories to the player so he can choose in which world he wants to play.  The initial histories are AI generated, 
+
+FR11. In the start of a game, the interface's console should receive the input from the player, choosing his initial story option.   
+
+FR12. In the start of a turn, the input interpreter could receive the input as an audio from the player as an alternative form of controlling the character.  The system must understand what's the player saying and then do the actions requested.
+
+FR13.  The map visualizer could show the player's and monster's icon,  so the player can locate himself and the monsters to understand the situation. 
+
+FR14.  The input interpreter must understand the player's natural language  to transform it into actions that the program can excecute 
+
+FR15.  The interface must be understandable and intuitive enough,  so any player can learn how to play without any difficulty 
+
+FR16. After each action in a battle turn, the battle calculator must calculate the player's and monster's stats in a fight, according to the dice roll, attack and defense of the participants in the battle.
+
+FR17. After the initial story is created, the map generator shall create a tile map to play in that session.   The map is generated automatically without any player intervention.
+
+FR18. At the start of each turn, the input receiver could allow the user to move with the WASD keys. The player can move his character using WASD
+
+FR19. At the end of every battle. the campaign generator must follow a coherent battle result based on the stats calculator's final calculus. Then enabling the player to continue with the campaign.
+
+FR20. At the start of a game, the session system must enforce the user to start a session  so the game progress can be saved, and then the campaign should continue where it ended the last time. 
 
 ## 3.3. Usability Requeriments
+
+UR01. If the player wants to do certain actions, the dice roller must output an integer number between 1 and 20, so the action can or cannot be done, the action efectiveness also could be affected by the dice output. 
+
+UR02. At the start of a game, the campaign generator must create three possible initial stories. At least one of them must be logic enough to be usable in the campaign, so the player can select it. 
+
+UR03. After the user selects the initial story, the map generator must create  a map  large enough to be played,  with at least 100 tiles.
+
+UR04. After the user selects the initial story, the map generator must create  a map  with the items and monsters required to complete the campaign according to the selected initial story 
+
+UR05. When the campaign goal has been fulfilled, the campaign generator must recognice that the player reached the end so the game can finish. The goal can be kill a specific monster, a number of monsters, found an item or reach a location.
+ 
+UR06. In a battle, the battle calculator must recognice when a monster or a player is dead so the battle can finish and the player can continue doing actions in the campaign, or the game is finished if he dies. 
 
 ## 3.4. Performance Requeriments
 
 ## 3.5. Logical Database Requeriments
+
+DR01. After the initial story is created, the database must save that initial story,  so the campaign generator can develop the game story according to it. There are four versions: The long one presented to the user, the short one used in the prompts, the list of keywords also used in some prompts, and just the goal.
+
+DR02. After the character is created and after each battle, the database must save the actual character's stats,  so the next battle can use them to do the calculus.
+
+DR03. After the map is created and after each battle, the database must save the actual monsters' stats for each monster.
+
+DR04. After each turn, the database shall save the actual monsters and character coordenades  so the map can use them to render.
+
+DR05. After the character is created, the database shall save the character's own story and description  so the AI image generator can use that description to make his icon and epic scenes images. Character description is conformed by: race characteristics, role characteristics, abilities, age and clothes.
 
 ## 3.6. Design Constraints
 
