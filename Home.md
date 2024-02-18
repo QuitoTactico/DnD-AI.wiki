@@ -4,6 +4,15 @@ DnD AI is a comprehensive game assistant service for Dungeons and Dragons player
 
 Is a service for role-like games players who has to take care of the management and creation of the game by themselves, usually manually. It is called 'DnD AI' and is a game assistant that benefits Dungeons and Dragons players and other games alike. Unlike 'AI Dungeon' our service not only take care of the creation of the world and characters information by text input but also uses AI to improve the experience by generating images of the characters and scenes of the story. Our service also has an integrated grid-based map to see the players and monsters ubication in any time. 
 
+---
+
+
+Each year, 10 million Dungeons and Dragons sessions are created, but did you know that more than half of these cannot take place due to a lack of a Dungeon Master? Dungeons and Dragons is a game that relies entirely on the imagination of its players, and among them, the Dungeon Master is the one who creates the story the players will follow, develops characters, their abilities, monsters, maps, and items – essentially, the heart of the game. We depend heavily on them, and there isn't always someone willing to take on the role.
+
+What if we replaced them with an artificial intelligence that is available at all times? One that allows you and your friends to play a quality session whenever you want, generating the map and enemies automatically. That's us, DnD-AI, and we want to offer you this new way of playing – much more focused on immediate gameplay and with a faster pace.
+
+Unlike similar ideas, we have various visual enhancements, such as real-time map visualization and the generation of images for the epic scenes that, until now, you could only imagine.
+
 ## Created by:
 - Esteban Vergara Giraldo
 - Miguel Angel Cock Cano
