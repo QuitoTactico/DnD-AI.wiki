@@ -32,7 +32,7 @@
 
 > Esteban: I've learn about django projects.
 
-> Miguel: .
+> Miguel: This week we prepared each other’s roles for the assignment. 
 
 > Sebastián: We discussed the requeriments that were going to be developed and distributed them. I redacted them and put them in the github project back log.
 
@@ -40,7 +40,7 @@
 
 > Esteban: Not really
 
-> Miguel: .
+> Miguel: For me was that I had to take my pc to the university to work that is something that I don’t usually do.
 
 > Sebastián: No, last week I didn't have any setbacks at all.
 
@@ -48,7 +48,7 @@
 
 > Esteban: My part of the requeriments, we need to put them in the template
 
-> Miguel: .
+> Miguel: Create the Django project in the git repository and advance in the assignment.
 
 > Sebastián: This week I will review and discuss with my group about the first deliverable and also investigate about the technologies that we are going to use.
 
