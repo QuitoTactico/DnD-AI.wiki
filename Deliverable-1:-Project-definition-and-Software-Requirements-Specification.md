@@ -16,6 +16,8 @@
     - [3.4. Performance Requeriments](#34-performance-requeriments)
     - [3.5. Logical Database Requeriments](#35-logical-database-requeriments)
     - [3.6. Design Constraints](#36-design-constraints)
+- [4. Video](#4-video)
+- [5. Project Management](#5-project-management)
 
 # 1. Introduction
 
@@ -36,3 +38,21 @@
 ## 1.4. Definitions
 
 # 2. References
+
+# 3. Specific Requeriments
+
+## 3.1. External Interfaces
+
+## 3.2. Functions
+
+## 3.3. Usability Requeriments
+
+## 3.4. Performance Requeriments
+
+## 3.5. Logical Database Requeriments
+
+## 3.6. Design Constraints
+
+# 4. Video
+
+# 5. Project Management
