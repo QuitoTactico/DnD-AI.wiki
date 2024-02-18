@@ -65,6 +65,28 @@ As such, users do not require any prior experience or knowledge to utilize DnD A
 
 ### 1.3.4. Limitations
 
+- Our project needs connection with the OpenAI API, which is the one that makes the initial story and develops the campaign route and understands the commands provided by the player in natural language. It’s indispensable, but it’s a paid API, so our balance could empty at anytime. 
+
+- Also, DnD-AI must need connection with Dall-E API if we develop the AI Image Generation requirements for the character icon and epic scene images. At least that API is free. 
+
+- For the course, we will deploy our project in google cloud, which has a 5 USD price per month. 
+
+- All our requests (user-project and project-APIs) will be via HTTP. 
+
+- An Internet connection is needed to use our project. 
+
+- At least, all of the API requests must be faster than 10 seconds, so the player doesn’t get bored waiting for the story to develop, or his desired actions to be performed. 
+
+- Our project is only usable from a computer, mobile devices sessions are not supported 
+
+- The host’s computer should have a microphone entry to use the optional audio input, an alternative way to perform actions 
+
+- The host’s computer must have a keyboard, to use the default terminal input. For our sake, that requirement is commonly fulfilled. 
+
+- For the first functional deliverable, we will only support one simultaneous session of the game. We will see if the project could support more simultaneous sessions in the future. 
+
+- For the first functional deliverable, we will only support one player per session. We will see if the project could support more players in the same session in the future. 
+
 ## 1.4. Definitions
 
 # 2. References
