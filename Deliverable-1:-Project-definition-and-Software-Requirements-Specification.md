@@ -274,7 +274,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Miguel: We had a really god work flow having reunions every week so we were always knowing what to do.
 
-> Sebastián: .
+> Sebastián: I'm very happy about our interactions and cooperation while making the First Deliverable, because the three of us where very involved in every part and everyone is very open to help and resolve the problem. Also we reviewed each other's work constantly so we could give feedback and make sure everything was alright.
 
 - What should we start doing (process improvements)?
 
@@ -282,7 +282,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Miguel: Since we are going to start to code more, I think the reunions should be longer planning carefully what the next steps in the implementations will be.
 
-> Sebastián: .
+> Sebastián: In the next sprints we should communicate a lot better and distribute the files separately, in order to be able to don't commit errors while merging the branches in the github.
 
 - What should we stop doing (process problems and bottlenecks)?
 
@@ -290,7 +290,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Miguel: This assignment we split the work a lot but from now on we well work more on everything and help more each other.
 
-> Sebastián: .
+> Sebastián: We should do a little bit of everything from now on, so everyone can learn to make everything that takes place in a web development.
 
 
 ## 5.4. Class Assignments
