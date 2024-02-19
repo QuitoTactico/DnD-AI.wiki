@@ -81,6 +81,8 @@
 
 > Sebastián: .
 
+[Meeting Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/65fd47f9-827a-4c4e-9f39-3ce77d037543)
+
 
 ---
 
