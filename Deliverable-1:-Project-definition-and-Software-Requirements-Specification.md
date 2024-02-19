@@ -221,6 +221,10 @@ DR05. After the character is created, the database shall save the character's ow
 
 ## 3.6. Design Constraints
 
+As our project relies on various AI tools for different aspects, as it grows, the number of prompts will increase. Consequently, we will eventually need to start paying for the use of these AI tools. 
+
+The project will be deployed in google cloud according to the course route. The hardware limitations will be the google servers' limitations (not known already).
+
 # 4. Video
 
 # 5. Project Management
