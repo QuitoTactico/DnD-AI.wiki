@@ -294,6 +294,10 @@ The project will be deployed in google cloud according to the course route. The 
 
 # 4. Video
 
+https://github.com/QuitoTactico/DnD-AI/assets/99926526/99ad7610-7972-40ab-9b66-211375090546
+
+https://www.youtube.com/watch?v=kHyDvGl2Yt0
+
 # 5. Project Management
 
 ## 5.1. Project (Backlog)
