@@ -136,6 +136,37 @@ As such, users do not require any prior experience or knowledge to utilize DnD A
 
 # 2. References
 
+Python: 
+We will be using python as our main code language in the development of DnD AI. 
+
+- Welcome to Python.org. (2024, 15 febrero). Python.org. https://www.python.org/  
+ 
+
+Django: 
+Django will be our python framework for the development of the back and front-end of the webpage. 
+
+- Django. (s. f.). Django Project. https://www.djangoproject.com/  
+
+
+Chat GPT: 
+We will be using Chat-GPT as our writing provider, leaving it in charge of the creation of the stories and the continuation of them. 
+
+- GPT-4. (s. f.). https://openai.com/gpt-4  
+
+
+Google Cloud: 
+For our database needs, we will be using Google Cloud services with the help of django. 
+
+- Cloud Computing Services | Google Cloud. (s. f.). Google Cloud. https://cloud.google.com/ 
+
+ 
+Dall-E: 
+Dall-E will be used for the creation of the illustrations of the players story. 
+
+- DALL·E 3. (s. f.). https://openai.com/dall-e-3
+
+   
+
 # 3. Specific Requeriments
 
 ## 3.1. External Interfaces
