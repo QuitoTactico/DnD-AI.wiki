@@ -171,7 +171,7 @@ Dall-E will be used for the creation of the illustrations of the players story.
 
 ## 3.1. External Interfaces
 
-**User-System connection: **
+**User-System connection:**
 
 - At the start of a game, the player can input the character he wants to be, like a magician, a warrior, or something else, with his statistics according to a point-limited system, into the console’s input label. Then, he would see his character stats on the character stats interface with an AI generated image of him (using Dall-E, that image generation is optional). 
 
@@ -191,7 +191,7 @@ Dall-E will be used for the creation of the illustrations of the players story.
 
 - Also, optionally (in future deliverables), the player could use an audio record button to input his decisions. An alternative action input for the user. 
 
-**Project-Database connection: **
+**Project-Database connection:**
 
 - At certain moments defined in the logic database requirements (DR0X), the game should need to save the character, items and monsters’ statistics (and optionally coordinates) in the database, so the game can continue where is left in the next game of the same session or take that data to do calculations. This statistics group consists in this:  
 
@@ -199,7 +199,7 @@ Dall-E will be used for the creation of the illustrations of the players story.
 
 - Also, the database should save 4 forms of the same initial story (the selected one), as: the long one presented to the user (string), the short one used in the prompts (string), the list of keywords also used in some prompts (list of strings), and just the goal (string). 
 
-**Project-APIs connection: **
+**Project-APIs connection:**
 
 The project will have connection with two APIs, OpenAI for text generation and Dall-E for image generation. 
 
@@ -306,15 +306,15 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 - What should we continue to do (best practices)?
 
-> Esteban: .
+> Esteban: We divided the work in a great manner, we were strong as a group, participative and proactive. It's the best group i've had in a long time. 
 
-> Miguel: We had a really god work flow having reunions every week so we were always knowing what to do.
+> Miguel: We had a really good work flow having reunions every week so we were always knowing what to do.
 
 > Sebastián: I'm very happy about our interactions and cooperation while making the First Deliverable, because the three of us where very involved in every part and everyone is very open to help and resolve the problem. Also we reviewed each other's work constantly so we could give feedback and make sure everything was alright.
 
 - What should we start doing (process improvements)?
 
-> Esteban: .
+> Esteban: Start documentating maaany many days before the deliverable, we will not have always the same free time, it's better to feel secure.
 
 > Miguel: Since we are going to start to code more, I think the reunions should be longer planning carefully what the next steps in the implementations will be.
 
@@ -322,7 +322,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 - What should we stop doing (process problems and bottlenecks)?
 
-> Esteban: .
+> Esteban: Improve our critic reading and comprehension. I'll probably ask more things to the teacher to be sure about some points of the deliverable (sorry for that XD). This way we don't have to understand what does the point of the deliverable is really trying to tell us through debates and some luck. Also improving our english talking (the accent and pronunciation is fine but maybe not the fluidity) and writing (mostly the redacting and use of logic connectors between ideas). I'm not so sure about some of our answers yet, but we'll see. I hope it went well for us.
 
 > Miguel: This assignment we split the work a lot but from now on we well work more on everything and help more each other.
 
