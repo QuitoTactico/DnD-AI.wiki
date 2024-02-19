@@ -4,8 +4,11 @@
 # Domain Model
 ![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/f63fd67a-4eeb-4ce3-bf52-72e6f9fe75d7)
 
-# High level diagram
+# High level diagram (beta)
 ![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/6948cd5e-67a6-45c7-8e84-770b10df373e)
+
+# High leven diagram (with data types)
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/9ef465f7-7c2c-4655-88d8-12c9f10bc36f)
 
 # Elevator Pitch (Spanish)
 Al año se crean 10 millones de partidas de Dungeons and Dragons, ¿pero sabías que más de la mitad de estas no pueden llevarse a cabo por falta de un Dungeon Master?, Dungeons and Dragons es un juego que depende completamente de la imaginación de sus jugadores, y entre ellos, el Dungeon Master es quien crea la historia que van a seguir los jugadores, crea los personajes, sus habilidades, los monstruos, mapas e ítems, es el corazón del juego, dependemos demasiado de él, y no siempre hay alguien que se anime a hacer el trabajo.
