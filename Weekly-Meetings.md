@@ -63,7 +63,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: Last week we were focused on the deliverable 1. I did: the product Purpose, the Scope, the User Characteristics, the References, the Performance Requirements and the design constraint.
 
 - Did we have any setbacks?
 
@@ -71,7 +71,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: Not really, with the help of my team everything went great.
 
 - What will we do this week?
 
@@ -79,7 +79,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: This week we will prepare the pitch and the first presentation of the project.
 
 [Meeting Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/65fd47f9-827a-4c4e-9f39-3ce77d037543)
 
