@@ -171,6 +171,42 @@ Dall-E will be used for the creation of the illustrations of the players story.
 
 ## 3.1. External Interfaces
 
+**User-System connection: **
+
+- At the start of a game, the player can input the character he wants to be, like a magician, a warrior, or something else, with his statistics according to a point-limited system, into the console’s input label. Then, he would see his character stats on the character stats interface with an AI generated image of him (using Dall-E, that image generation is optional). 
+
+- At the start of a game, the initial story generator offers three campaign options to the player (this contains the world context and the goal which the player needs to fulfill). The player can select his desired campaign using the console’s input label (writing 1, 2 or 3). Then, the campaign generator will develop the campaign according to the selected initial story, showing that development after each user action or decision.  
+
+- If the player is not in a battle, the user can write his desired actions or decisions (like walking somewhere, opening a door or approaching an enemy) in natural language on the console’s input label. Then, according to the “actual circumstances” (like the ubication possible actions) the campaign generator will write the result of that action or decision, this will be showed to the user via game console. 
+
+- If the player is in a battle, the user can write his desired actions (like attack or defense) in natural language on the console’s input label. The results of those actions depending on the user stats, position and the enemy stats are seen on the console (text), wrote by the campaign generator, and in the user stats interface (int), calculus made by the battle calculator. 
+
+- In a battle, the dice roller generates a random integer number between 1 and 20 and gives it to the battle calculator. The battle calculator needs it to calculate the output, as the dice number affects the effectiveness of an attack or a defense. 
+
+- In a battle, if through action inputs and battle development the player reaches 0 HP (health points, an integer showed up in the character interface) by enemy attacks or something else (the circumstances can be unique and strange depending on the player’s creativity), the console shows him a “You Lose...” text, then the campaign and game session ends. 
+
+- If through action inputs and campaign development, the player reaches or fulfills the campaign goal (like reaching a zone, killing a specific enemy or finding an item), the console shows him a “You WIN!” text, then the campaign and game session ends. 
+
+- Optionally (in future deliverables), the player could see a tiled-based map of his game. That’s an alternative output for the player actions.  
+
+- Also, optionally (in future deliverables), the player could use an audio record button to input his decisions. An alternative action input for the user. 
+
+**Project-Database connection: **
+
+- At certain moments defined in the logic database requirements (DR0X), the game should need to save the character, items and monsters’ statistics (and optionally coordinates) in the database, so the game can continue where is left in the next game of the same session or take that data to do calculations. This statistics group consists in this:  
+
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/4196f1c6-4904-4daa-889e-aab8a14fb498)
+
+- Also, the database should save 4 forms of the same initial story (the selected one), as: the long one presented to the user (string), the short one used in the prompts (string), the list of keywords also used in some prompts (list of strings), and just the goal (string). 
+
+**Project-APIs connection: **
+
+The project will have connection with two APIs, OpenAI for text generation and Dall-E for image generation. 
+
+- OpenAI will receive text-based inputs, like the initial story and player actions to write the development of the campaign in each turn. Also interpreting the player input as a list of keywords so the system can understand them as commands to execute (like movement in any direction or place, open doors and attack enemies, also being helpful in the creation of the character). Both the initial story/campaign generation and input interpretation are very important for our game. 
+
+- Dall-E will receive text-based inputs, like the character description, to generate an image of the character. We will put that generated image in the character interface. Also, could receive a situation description, so it will generate image of the “epic scenes” presented through the game (mostly in battles). 
+
 ## 3.2. Functions
 FR01. If the player wants to do certain actions, the dice roller must output an integer number between 1 and 20, so the action can or cannot be done, the action efectiveness also could be affected by the dice output. 
 
