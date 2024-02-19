@@ -272,7 +272,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Esteban: .
 
-> Miguel: .
+> Miguel: We had a really god work flow having reunions every week so we were always knowing what to do.
 
 > Sebastián: .
 
@@ -280,7 +280,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Esteban: .
 
-> Miguel: .
+> Miguel: Since we are going to start to code more, I think the reunions should be longer planning carefully what the next steps in the implementations will be.
 
 > Sebastián: .
 
@@ -288,7 +288,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Esteban: .
 
-> Miguel: .
+> Miguel: This assignment we split the work a lot but from now on we well work more on everything and help more each other.
 
 > Sebastián: .
 
