@@ -61,7 +61,7 @@
 
 > Esteban: The first deliverable, planning the requierements and creating a mockup for the interface.
 
-> Miguel: .
+> Miguel: Beta front-end code for the presentation
 
 > Sebastián: Last week we were focused on the deliverable 1. I did: the product Purpose, the Scope, the User Characteristics, the References, the Performance Requirements and the design constraint.
 
