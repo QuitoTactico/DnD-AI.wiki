@@ -59,7 +59,7 @@
 
 - What did we do last week?
 
-> Esteban: .
+> Esteban: The first deliverable, planning the requierements and creating a mockup for the interface.
 
 > Miguel: .
 
@@ -67,21 +67,21 @@
 
 - Did we have any setbacks?
 
-> Esteban: .
+> Esteban: MMMM... Nah c:
 
-> Miguel: .
+> Miguel: I don't think so
 
 > Sebastián: Not really, with the help of my team everything went great.
 
 - What will we do this week?
 
-> Esteban: .
+> Esteban: Finish the deliverable and present our results.
 
-> Miguel: .
+> Miguel: The exposition
 
 > Sebastián: This week we will prepare the pitch and the first presentation of the project.
 
-[Meeting Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/65fd47f9-827a-4c4e-9f39-3ce77d037543)
+[Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/65fd47f9-827a-4c4e-9f39-3ce77d037543)
 
 
 ---
