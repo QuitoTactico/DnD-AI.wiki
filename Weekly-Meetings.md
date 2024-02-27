@@ -54,7 +54,7 @@
 
 > Sebastián: This week I will review and discuss with my group about the first deliverable and also investigate about the technologies that we are going to use.
 
-[Meeting photo link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/6234142b-2133-41b4-893d-b136e6373b7f)
+- [Meeting photo link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/6234142b-2133-41b4-893d-b136e6373b7f)
 
 
 ## Week 3
@@ -83,7 +83,7 @@
 
 > Sebastián: This week we will prepare the pitch and the first presentation of the project.
 
-[Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/65fd47f9-827a-4c4e-9f39-3ce77d037543)
+- [Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/65fd47f9-827a-4c4e-9f39-3ce77d037543)
 
 # Deliverable 2
 
@@ -113,7 +113,7 @@
 
 > Sebastián: .
 
-[Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/fc77e79e-9ab8-48b5-a1d4-2ee5c17127de)
+- [Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/fc77e79e-9ab8-48b5-a1d4-2ee5c17127de)
 
 
 ---
