@@ -1,4 +1,6 @@
-# Week 1
+# Deliverable 1
+
+## Week 1
 
 - What did we do last week?
 
@@ -26,7 +28,7 @@
 
 - [Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/2c38eb90-0ee6-48b8-ab82-1d181174340f)
 
-# Week 2
+## Week 2
 
 - What did we do last week?
 
@@ -55,7 +57,7 @@
 [Meeting photo link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/6234142b-2133-41b4-893d-b136e6373b7f)
 
 
-# Week 3
+## Week 3
 
 - What did we do last week?
 
@@ -83,11 +85,41 @@
 
 [Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/65fd47f9-827a-4c4e-9f39-3ce77d037543)
 
+# Deliverable 2
+
+## Week 4
+
+- What did we do last week?
+
+> Esteban: The presentation and the division of responsability on the requirements, basically.
+
+> Miguel: .
+
+> Sebastián: .
+
+- Did we have any setbacks?
+
+> Esteban: Not really, again (lucky us)
+
+> Miguel: .
+
+> Sebastián: .
+
+- What will we do this week?
+
+> Esteban: Add the models in the project
+
+> Miguel: Continue developing the front-end
+
+> Sebastián: .
+
 
 ---
 
 
 # Template
+
+## Week #
 
 - What did we do last week?
 
