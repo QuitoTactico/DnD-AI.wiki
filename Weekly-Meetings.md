@@ -93,7 +93,7 @@
 
 > Esteban: The presentation and the division of responsability on the requirements, basically.
 
-> Miguel: .
+> Miguel: Planed of improving the front.
 
 > Sebastián: Did the presentation of the github part of the project
 
@@ -101,7 +101,7 @@
 
 > Esteban: Not really, again (lucky us)
 
-> Miguel: .
+> Miguel: Nothing.
 
 > Sebastián: Nope
 
@@ -109,7 +109,7 @@
 
 > Esteban: Add the models in the project
 
-> Miguel: Continue developing the front-end
+> Miguel: Continue developing the front-end.
 
 > Sebastián: Learn how to connect ChatGPT with our django project
 
@@ -122,7 +122,7 @@
 
 > Esteban: Models created, default weapons for each class, dice roll allowed and corrupt the database twice XD
 
-> Miguel: .
+> Miguel: Design the front on Canva with the team.
 
 > Sebastián: We had a meeting with our project managers and established the objectives for our project in terms of launch.
 
@@ -130,7 +130,7 @@
 
 > Esteban: Corrupting the database and repoblating it, of course
 
-> Miguel: .
+> Miguel: We are chill.
 
 > Sebastián: Again, didn't have any problems
 
@@ -138,7 +138,7 @@
 
 > Esteban: I don't know, there's so much things to do
 
-> Miguel: .
+> Miguel: Refactor the front and deleted the bootstrap to implement our own CSS.
 
 > Sebastián: Learn about LangChain technology to implement in the project.
 
@@ -150,7 +150,7 @@
 
 > Esteban: Level_up options for weapon and character, full combat system, test page, default weapon and races/classes icons, and RAT (the best commit in history, only to add rats to the game). Guess what, I corrupted the database again XDDDDDDDDDDDDDDDD.
 
-> Miguel: .
+> Miguel: Refactor the front and deleted the bootstrap to implement our own CSS.
 
 > Sebastián: 
 
@@ -158,7 +158,7 @@
 
 > Esteban: .
 
-> Miguel: .
+> Miguel: Maybe my lack of time.
 
 > Sebastián: .
 
@@ -166,7 +166,7 @@
 
 > Esteban: .
 
-> Miguel: .
+> Miguel: Improve the front.
 
 > Sebastián: .
 
@@ -176,7 +176,7 @@
 
 > Esteban: Monster enemy is now selectable individually, default random names for characters and monsters, inventory system, interactive map (my favourite), interface upgraded to console update.
 
-> Miguel: .
+> Miguel: Improved the front and define the grid container.
 
 > Sebastián: .
 
@@ -184,7 +184,7 @@
 
 > Esteban: .
 
-> Miguel: .
+> Miguel: Not really.
 
 > Sebastián: .
 
@@ -192,7 +192,7 @@
 
 > Esteban: .
 
-> Miguel: .
+> Miguel: Finish the front and start planing animations and effects for the front.
 
 > Sebastián: .
 
