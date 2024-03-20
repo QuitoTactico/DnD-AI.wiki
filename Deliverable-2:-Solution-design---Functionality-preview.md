@@ -19,7 +19,8 @@
 ![Imagen de WhatsApp 2024-03-20 a las 01 41 12_01e977b1](https://github.com/QuitoTactico/DnD-AI/assets/99926526/50339707-75ec-4458-914d-768c794ed99a)
 ![Imagen de WhatsApp 2024-03-20 a las 01 41 12_39379a41](https://github.com/QuitoTactico/DnD-AI/assets/99926526/e7d1f3a2-43b1-4f28-936e-b82ced0b256f)
 ![Imagen de WhatsApp 2024-03-20 a las 01 41 12_b2a19990](https://github.com/QuitoTactico/DnD-AI/assets/99926526/32d5cc74-ced1-4540-83ed-ebee984263ab)
- 
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/d00273fa-5b56-4056-83f2-b580ca2b47d2)
+
 
 # 3. Repository  
 
