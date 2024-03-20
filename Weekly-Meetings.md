@@ -95,7 +95,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: Did the presentation of the github part of the project
 
 - Did we have any setbacks?
 
@@ -103,7 +103,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: Nope
 
 - What will we do this week?
 
@@ -111,7 +111,7 @@
 
 > Miguel: Continue developing the front-end
 
-> Sebastián: .
+> Sebastián: Learn how to connect ChatGPT with our django project
 
 - [Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/fc77e79e-9ab8-48b5-a1d4-2ee5c17127de)
 - [Meeting with the Project Management team](https://github.com/QuitoTactico/DnD-AI/assets/99926526/1bfb6c5d-088c-4a60-9835-dda315635893)
@@ -124,7 +124,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: We had a meeting with our project managers and established the objectives for our project in terms of launch.
 
 - Did we have any setbacks?
 
@@ -132,7 +132,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: Again, didn't have any problems
 
 - What will we do this week?
 
@@ -140,7 +140,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: Learn about LangChain technology to implement in the project.
 
 - [Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/a1006c45-32cf-4e18-9610-045be82489f4)
 
@@ -152,7 +152,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: 
 
 - Did we have any setbacks?
 
