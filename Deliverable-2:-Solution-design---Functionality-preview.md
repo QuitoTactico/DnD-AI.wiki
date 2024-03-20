@@ -2,27 +2,7 @@
 
 ## 1.1. Deployment Diagram 
 
-[Create a Deployment Diagram that illustrates the integration of various system elements, including software, hardware, and networks, to achieve the necessary functionality. This diagram should be a refined version of the high-level design diagram. Construct the diagram using draw.io or GenMyModel, ensuring strict adherence to the graphical notation standards of UML. For each node, detail the technologies to be used, including names and, if applicable, versions of those technologies. 
-
- 
-
- 
-
-Guidelines and examples: 
-
-https://www.youtube.com/watch?v=o5kOHVZ08o0  
-
-https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-deployment-diagram/ 
-
-https://www.ibm.com/support/knowledgecenter/SS8PJ7_9.5.0/com.ibm.xtools.modeler.doc/topics/cdepd.html 
-
-https://creately.com/blog/diagrams/deployment-diagram-tutorial/ 
-
-https://www.tutorialspoint.com/uml/uml_deployment_diagram.htm 
-
-https://www.lucidchart.com/pages/uml-deployment-diagram] 
-
- 
+![despliegue](https://github.com/QuitoTactico/DnD-AI/assets/99926526/b93ab06d-6f0c-46f7-a693-fd48582f91a1)
 
 ## 1.2. Component Diagram  
 
@@ -38,35 +18,12 @@ https://www.lucidchart.com/pages/uml-deployment-diagram]
 
  
 
-[Represent graphically (at wireframe or mockup level) each of the views or windows of the solution, keeping in mind that the graphs should implicitly answer the following questions: 
-
-1. What? The main content groups.  
-
-2. Where? The structure of the information.  
-
-3. How? The basic description and visualization of the user-interface interaction. 
-
- 
-
-Guidelines and examples: 
-
-https://www.mockplus.com/blog/post/wireframe-mockup-prototype-selection-of-prototyping-tools 
-
-https://brainhub.eu/blog/difference-between-wireframe-mockup-prototype/] 
-
- 
-
- 
-
 # 3. Repository  
 
-[Create a GitHub repository containing commits from each team member. Ensure that each commit includes descriptive and clear comments.  
+- https://github.com/QuitoTactico/DnD-AI/tree/main
+- https://github.com/QuitoTactico/DnD-AI/blob/main/requeriments.txt
+- https://github.com/QuitoTactico/DnD-AI/blob/main/README.md
 
-In the requirements.txt file, list all required libraries that need to be installed before executing the program 
-
-In the README file, include instructions for running the program, along with any necessary commands and their respective parameters.] 
-
- 
 
 # 4. Video 
 
