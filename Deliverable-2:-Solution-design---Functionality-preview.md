@@ -26,29 +26,7 @@ https://www.lucidchart.com/pages/uml-deployment-diagram]
 
 ## 1.2. Component Diagram  
 
-[Create a Component Diagram that depicts the software modules and their dependency relationships. Enhance the diagram by including a general architectural overview and providing descriptions for each module. Keep in mind that the implementation view should highlight the project's integration aspects. Develop this diagram using draw.io or GenMyModel while adhering to the graphical notation rules of UML. 
-
- 
-
-Guidelines and examples:  
-
-https://www.youtube.com/watch?v=o5kOHVZ08o0 
-
-https://www.visual-paradigm.com/guide/uml-unified-modeling-language/what-is-component-diagram/ 
-
-https://www.uml-diagrams.org/component-diagrams.html http://agilemodeling.com/artifacts/componentDiagram.htm 
-
-https://www.lucidchart.com/pages/uml-component-diagram 
-
-https://codeburst.io/software-architecture-the-difference-between-architecture-and-design-7936abdd5830 
-
-https://towardsdatascience.com/10-common-software-architectural-patterns-in-a-nutshell-a0b47a1e9013 
-
-https://www.oreilly.com/programming/free/files/software-architecture-patterns.pdf] 
-
- 
-
- 
+![Imagen de WhatsApp 2024-03-19 a las 22 36 59_83594a1d](https://github.com/QuitoTactico/DnD-AI/assets/99926526/50f39c8c-adf6-4056-b9dc-4292d8c48869)
 
 ## 1.3. Data Model 
 
