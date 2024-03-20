@@ -113,12 +113,40 @@ Evidence of compliance with planned requirements for this iteration [00:02:00 mi
 
 # 5. Project management  
 
-Record weekly meetings (each student should answer: What did you do last week? What are you going to do this week? Are there any obstacles in the way?). 
+## 5.1. Project (Backlog)
+https://github.com/users/QuitoTactico/projects/1
 
-Report Sprint retrospective (the team must answer: What should we continue to do (best practices)? What should we start doing (process improvements)? What should we stop doing (process problems and bottlenecks)?).  
+## 5.2. Weekly Meetings
+https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
-Develop class assignments and add them to the wiki.  
+## 5.3. Report Retrospective
 
-Requirements with updated status, tasks, and responsible individuals. 
+- What should we continue to do (best practices)?
+
+> Esteban: 
+
+> Miguel: 
+
+> Sebastián: 
+
+- What should we start doing (process improvements)?
+
+> Esteban: 
+
+> Miguel: 
+
+> Sebastián: 
+
+- What should we stop doing (process problems and bottlenecks)?
+
+> Esteban: 
+
+> Miguel: 
+
+> Sebastián: 
+
+
+## 5.4. Class Assignments
+https://github.com/QuitoTactico/DnD-AI/wiki/Class-Activities,-Diagrams-and-Models
 
  
