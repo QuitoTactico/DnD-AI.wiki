@@ -30,36 +30,9 @@
 
 # 4. Video 
 
-Add the link to the video, ensuring access (YouTube, Vimeo). 
+https://github.com/QuitoTactico/DnD-AI/assets/99926526/99ad7610-7972-40ab-9b66-211375090546
 
-All members must appear at some point in the video. 
-
-Length of the video: 00:04:00 to 00:05:00 minutes. 
- 
-
-Video structure: 
-
- 
-
-Pitch, presented by ONE of the members (Supporting video https://youtu.be/554Fwv7jQMI) [00:01:00 minutes]. 
-
-Team members 
-
-Project name 
-
-Problem 
-
-Solution 
-
-Where you are and where you want to go.  
-
-Explanation (but not reading) of the requirements addressed for this delivery [00:02:00 minutes]. 
-
-Evidence of compliance with planned requirements for this iteration [00:02:00 minutes]. 
-
- 
-
- 
+https://www.youtube.com/watch?v=kHyDvGl2Yt0
 
 # 5. Project management  
 
