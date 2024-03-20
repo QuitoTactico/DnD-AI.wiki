@@ -30,19 +30,9 @@ https://www.lucidchart.com/pages/uml-deployment-diagram]
 
 ## 1.3. Data Model 
 
-[Make a Relational Database Model (RDS) as a refined version of the domain model. This diagram should be designed using draw.io or GenMyModel and adhere to the graphical notation rules for RDSs. 
+(Provisional)
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/ea4ab5d4-886d-439c-91b7-e3f8a7494171)
 
- 
-
-Guidelines and examples:  
-
-https://www.youtube.com/watch?v=6ey2CXVXpJ0&t=12s] 
-
- 
-
- 
-
- 
 
 # 2. Mockups 
 
