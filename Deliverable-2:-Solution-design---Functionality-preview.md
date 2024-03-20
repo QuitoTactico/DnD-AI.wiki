@@ -139,7 +139,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 - What should we stop doing (process problems and bottlenecks)?
 
-> Esteban: 
+> Esteban: Modifying the documents in which other members are working on, because it makes so hard to merge. Also... Overworking. I REALLY LOVE this project but I'm not feeling so well RN, I need to sleep more and everybody knows it. I need to rest.
 
 > Miguel: 
 
