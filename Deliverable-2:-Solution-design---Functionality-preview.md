@@ -11,11 +11,14 @@
 ## 1.3. Data Model 
 
 (Provisional)
-![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/ea4ab5d4-886d-439c-91b7-e3f8a7494171)
 
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/ea4ab5d4-886d-439c-91b7-e3f8a7494171)
 
 # 2. Mockups 
 
+![Imagen de WhatsApp 2024-03-20 a las 01 41 12_01e977b1](https://github.com/QuitoTactico/DnD-AI/assets/99926526/50339707-75ec-4458-914d-768c794ed99a)
+![Imagen de WhatsApp 2024-03-20 a las 01 41 12_39379a41](https://github.com/QuitoTactico/DnD-AI/assets/99926526/e7d1f3a2-43b1-4f28-936e-b82ced0b256f)
+![Imagen de WhatsApp 2024-03-20 a las 01 41 12_b2a19990](https://github.com/QuitoTactico/DnD-AI/assets/99926526/32d5cc74-ced1-4540-83ed-ebee984263ab)
  
 
 # 3. Repository  
@@ -74,7 +77,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Miguel: Continue with the working pace since we have finished so many requirements.
 
-> Sebastián: 
+> Sebastián: .
 
 - What should we start doing (process improvements)?
 
@@ -82,7 +85,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Miguel: For my part improve the documentation of the front so it is more readable and scalable and start the new views.
 
-> Sebastián: 
+> Sebastián: .
 
 - What should we stop doing (process problems and bottlenecks)?
 
@@ -90,7 +93,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Miguel: I do not think that we should stop doing anything, the work
 
-> Sebastián: 
+> Sebastián: .
 
 
 ## 5.4. Class Assignments
