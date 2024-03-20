@@ -136,7 +136,7 @@
 
 - What will we do this week?
 
-> Esteban: I don't know, there's so much things to do
+> Esteban: I don't know, there's so many things to do
 
 > Miguel: Refactor the front and deleted the bootstrap to implement our own CSS.
 
