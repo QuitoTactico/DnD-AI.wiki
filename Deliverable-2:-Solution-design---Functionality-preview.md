@@ -123,7 +123,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 - What should we continue to do (best practices)?
 
-> Esteban: 
+> Esteban: Working hard and our labour documentating. That documentation was very useful for me.
 
 > Miguel: 
 
@@ -131,7 +131,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 - What should we start doing (process improvements)?
 
-> Esteban: 
+> Esteban: Dividing better the responsabilities and planning better the 
 
 > Miguel: 
 
