@@ -128,7 +128,7 @@
 
 - Did we have any setbacks?
 
-> Esteban: .
+> Esteban: Corrupting the database and repoblating it, of course
 
 > Miguel: .
 
@@ -136,7 +136,7 @@
 
 - What will we do this week?
 
-> Esteban: .
+> Esteban: I don't know, there's so much things to do
 
 > Miguel: .
 
