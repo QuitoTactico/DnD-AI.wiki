@@ -125,7 +125,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Esteban: Working hard and our labour documentating. That documentation was very useful for me.
 
-> Miguel: 
+> Miguel: Continue with the working pace since we have finished so many requirements.
 
 > Sebastián: 
 
@@ -133,7 +133,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Esteban: Dividing better the responsabilities and planning better the 
 
-> Miguel: 
+> Miguel: For my part improve the documentation of the front so it is more readable and scalable and start the new views.
 
 > Sebastián: 
 
@@ -141,7 +141,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Esteban: Modifying the documents in which other members are working on, because it makes so hard to merge. Also... Overworking. I REALLY LOVE this project but I'm not feeling so well RN, I need to sleep more and everybody knows it. I need to rest.
 
-> Miguel: 
+> Miguel: I do not think that we should stop doing anything, the work
 
 > Sebastián: 
 
