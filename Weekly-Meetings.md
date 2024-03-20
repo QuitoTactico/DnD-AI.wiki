@@ -156,7 +156,7 @@
 
 - Did we have any setbacks?
 
-> Esteban: .
+> Esteban: Corrupting the database again. Merging our progress was difficult again.
 
 > Miguel: Maybe my lack of time.
 
@@ -164,7 +164,7 @@
 
 - What will we do this week?
 
-> Esteban: .
+> Esteban: Rest in peace, hopefully.
 
 > Miguel: Improve the front.
 
@@ -182,7 +182,7 @@
 
 - Did we have any setbacks?
 
-> Esteban: .
+> Esteban: The map was really hard to do, but so entertaining. There were soooo many tries, that was annoying.
 
 > Miguel: Not really.
 
@@ -190,7 +190,7 @@
 
 - What will we do this week?
 
-> Esteban: .
+> Esteban: Die peacefully after a well done work. (Hopefully) 
 
 > Miguel: Finish the front and start planing animations and effects for the front.
 
