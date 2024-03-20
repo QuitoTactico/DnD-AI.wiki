@@ -152,7 +152,7 @@
 
 > Miguel: Refactor the front and deleted the bootstrap to implement our own CSS.
 
-> Sebastián: 
+> Sebastián: Last week I didn't really work too much on the project.
 
 - Did we have any setbacks?
 
@@ -160,7 +160,7 @@
 
 > Miguel: Maybe my lack of time.
 
-> Sebastián: .
+> Sebastián: Nope
 
 - What will we do this week?
 
@@ -168,7 +168,7 @@
 
 > Miguel: Improve the front.
 
-> Sebastián: .
+> Sebastián: Learn how to implement LangChain technology to the project
 
 ## Week 7
 
@@ -178,7 +178,7 @@
 
 > Miguel: Improved the front and define the grid container.
 
-> Sebastián: .
+> Sebastián: I tried implementing Chat Gpt prompts and responses to the page 
 
 - Did we have any setbacks?
 
@@ -186,7 +186,7 @@
 
 > Miguel: Not really.
 
-> Sebastián: .
+> Sebastián: The functions of chatgpt api that I was using were too old, so I had to change it to the new ones. Also, my secret key didn't work.
 
 - What will we do this week?
 
@@ -194,7 +194,7 @@
 
 > Miguel: Finish the front and start planing animations and effects for the front.
 
-> Sebastián: .
+> Sebastián: I will do the component diagram, and help with de data one. Also I'm going to prepare the elevator pitch
 
 - [Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/b07b91ea-3dd3-40d1-b057-77f1e25eb78f)
 
