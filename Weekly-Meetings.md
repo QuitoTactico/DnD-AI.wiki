@@ -116,7 +116,7 @@
 - [Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/fc77e79e-9ab8-48b5-a1d4-2ee5c17127de)
 - [Meeting with the Project Management team](https://github.com/QuitoTactico/DnD-AI/assets/99926526/1bfb6c5d-088c-4a60-9835-dda315635893)
 
-## Week 4
+## Week 5
 
 - What did we do last week?
 
@@ -144,7 +144,83 @@
 
 - [Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/a1006c45-32cf-4e18-9610-045be82489f4)
 
+## Week 6
 
+- What did we do last week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- Did we have any setbacks?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- What will we do this week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+## Week 7
+
+- What did we do last week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- Did we have any setbacks?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- What will we do this week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+## Week 8
+
+- What did we do last week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- Did we have any setbacks?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- What will we do this week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
 
 ---
 
