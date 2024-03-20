@@ -196,32 +196,6 @@
 
 > Sebastián: .
 
-## Week 8
-
-- What did we do last week?
-
-> Esteban: .
-
-> Miguel: .
-
-> Sebastián: .
-
-- Did we have any setbacks?
-
-> Esteban: .
-
-> Miguel: .
-
-> Sebastián: .
-
-- What will we do this week?
-
-> Esteban: .
-
-> Miguel: .
-
-> Sebastián: .
-
 ---
 
 
