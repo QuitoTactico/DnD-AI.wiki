@@ -120,7 +120,7 @@
 
 - What did we do last week?
 
-> Esteban: .
+> Esteban: Models created, default weapons for each class, dice roll allowed and corrupt the database twice XD
 
 > Miguel: .
 
@@ -148,7 +148,7 @@
 
 - What did we do last week?
 
-> Esteban: .
+> Esteban: Level_up options for weapon and character, full combat system, test page, default weapon and races/classes icons, and RAT (the best commit in history, only to add rats to the game). Guess what, I corrupted the database again XDDDDDDDDDDDDDDDD.
 
 > Miguel: .
 
@@ -174,7 +174,7 @@
 
 - What did we do last week?
 
-> Esteban: .
+> Esteban: Monster enemy is now selectable individually, default random names for characters and monsters, inventory system, interactive map (my favourite), interface upgraded to console update.
 
 > Miguel: .
 
