@@ -51,15 +51,15 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Miguel: Continue with the working pace since we have finished so many requirements.
 
-> Sebastián: .
+> Sebastián: Working as a very collaborative team, with the best attitude. We also should continue advancing so fast, in order to be able to achieve much more that we were expecting.
 
 - What should we start doing (process improvements)?
 
-> Esteban: Dividing better the responsabilities and planning better the 
+> Esteban: Dividing better the responsabilities and planning better the requirements for each sprint.
 
 > Miguel: For my part improve the documentation of the front so it is more readable and scalable and start the new views.
 
-> Sebastián: .
+> Sebastián: Help much more with the developing of the project functions.
 
 - What should we stop doing (process problems and bottlenecks)?
 
@@ -67,7 +67,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Miguel: I do not think that we should stop doing anything, the work
 
-> Sebastián: .
+> Sebastián: I think we should organize better the files and folders of the project.
 
 
 ## 5.4. Class Assignments
