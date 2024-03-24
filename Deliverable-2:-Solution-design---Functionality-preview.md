@@ -14,6 +14,10 @@
 
 ![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/ea4ab5d4-886d-439c-91b7-e3f8a7494171)
 
+(The real one)
+
+![Imagen de WhatsApp 2024-03-21 a las 19 42 48_60d5980d](https://github.com/QuitoTactico/DnD-AI/assets/99926526/a2f0ec1d-a948-46c9-bb3a-9a45d1fedd60)
+
 # 2. Mockups 
 
 ![Imagen de WhatsApp 2024-03-20 a las 01 41 12_01e977b1](https://github.com/QuitoTactico/DnD-AI/assets/99926526/50339707-75ec-4458-914d-768c794ed99a)
