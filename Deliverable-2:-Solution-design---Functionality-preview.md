@@ -30,6 +30,10 @@ In the practice, we don't really have any optional or nullable fields, they're i
 ![Imagen de WhatsApp 2024-03-20 a las 01 41 12_39379a41](https://github.com/QuitoTactico/DnD-AI/assets/99926526/e7d1f3a2-43b1-4f28-936e-b82ced0b256f)
 ![Imagen de WhatsApp 2024-03-20 a las 01 41 12_b2a19990](https://github.com/QuitoTactico/DnD-AI/assets/99926526/32d5cc74-ced1-4540-83ed-ebee984263ab)
 ![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/d00273fa-5b56-4056-83f2-b580ca2b47d2)
+This is how it was in the first deliverable:  
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/ffddc9c2-473e-4cb8-b26d-45b949c64d6f)
+And this is how it looks right now:  
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/da7499b1-d853-4626-b808-0b0f9728ad61)
 
 
 # 3. Repository  
