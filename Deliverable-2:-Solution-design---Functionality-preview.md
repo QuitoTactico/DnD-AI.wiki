@@ -12,7 +12,7 @@
 
 (Provisional)
 
-![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/ea4ab5d4-886d-439c-91b7-e3f8a7494171)
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/4ff0f25a-3753-401e-9025-f15e0642077c)
 
 (The real one)
 
