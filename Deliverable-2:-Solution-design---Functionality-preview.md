@@ -45,8 +45,6 @@ And this is how it looks right now:
 
 # 4. Video 
 
-https://github.com/QuitoTactico/DnD-AI/assets/99926526/99ad7610-7972-40ab-9b66-211375090546
-
 https://www.youtube.com/watch?v=kHyDvGl2Yt0
 
 # 5. Project management  
