@@ -4,6 +4,8 @@
 
 ![despliegue](https://github.com/QuitoTactico/DnD-AI/assets/99926526/b93ab06d-6f0c-46f7-a693-fd48582f91a1)
 
+Game Functions component and LangChain (also called AI connection component) are inside of the Views component, we didn't wanted to make it more complex showing internal components of another component.
+
 ## 1.2. Component Diagram  
 
 ![Imagen de WhatsApp 2024-03-19 a las 22 36 59_83594a1d](https://github.com/QuitoTactico/DnD-AI/assets/99926526/50f39c8c-adf6-4056-b9dc-4292d8c48869)
