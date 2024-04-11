@@ -24,4 +24,46 @@ What if we replaced them with an artificial intelligence that is available at al
 
 Unlike similar ideas, we have various visual enhancements, such as real-time map visualization and the generation of images for the epic scenes that, until now, you could only imagine.
 
+---
+
+# Slogan
+“Level up your game!”
+
+# Logo
+One of these three options:
+   
+
+
+# Fonts
+- Sixtyfour - https://fonts.google.com/specimen/Sixtyfour?query=sixty  
+ 
+- Workbench - https://fonts.google.com/specimen/Workbench?query=workbench  
+ 
+- Jacquarda Bastarda 9 - https://fonts.google.com/specimen/Jacquarda+Bastarda+9?query=bastard 
+
+
+# Color Palette
+| ¿En qué es usado ahora? | HEX      | Color                         |
+|-------------------------|----------|-------------------------------|
+| Fuente Negra            | `#000000`| <div style="width:30px; height:20px; background-color:#000000;"></div> |
+| Background              | `#212529`| <div style="width:30px; height:20px; background-color:#212529;"></div> |
+| Map BG                  | `#2C3034`| <div style="width:30px; height:20px; background-color:#2C3034;"></div> |
+| Fuente Gris             | `#808080`| <div style="width:30px; height:20px; background-color:#808080;"></div> |
+| Ícono Actual (dragón vs rata) | `#DD263C`| <div style="width:30px; height:20px; background-color:#DD263C;"></div> |
+| Botones                 | `#D62828`| <div style="width:30px; height:20px; background-color:#D62828;"></div> |
+| History y Fuente Blanca | `#FFFFFF`| <div style="width:30px; height:20px; background-color:#FFFFFF;"></div> |
+						
+
+Miguel left these ones commented. I will put them here if they're needed in the future.
+| Color          | HEX     | Cuadro                                  |
+|----------------|---------|-----------------------------------------|
+| Black          | #333333 | `<div style="background-color:#333333; width:30px; height:20px;"></div>` |
+| Dark Grey      | #212529 | `<div style="background-color:#212529; width:30px; height:20px;"></div>` |
+| Grey           | #454c54 | `<div style="background-color:#454c54; width:30px; height:20px;"></div>` |
+| Brown          | #462e2e | `<div style="background-color:#462e2e; width:30px; height:20px;"></div>` |
+| Brown          | #BCA371 | `<div style="background-color:#BCA371; width:30px; height:20px;"></div>` |
+| Red            | #D62828 | `<div style="background-color:#D62828; width:30px; height:20px;"></div>` |
+| Red            | #ff6f6f | `<div style="background-color:#ff6f6f; width:30px; height:20px;"></div>` |
+| Light grey-blue| #8DA1B9 | `<div style="background-color:#8DA1B9; width:30px; height:20px;"></div>` |
+| Green          | #21D19F | `<div style="background-color:#21D19F; width:30px; height:20px;"></div>` |
 
