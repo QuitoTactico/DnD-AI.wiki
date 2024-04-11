@@ -32,38 +32,46 @@ Unlike similar ideas, we have various visual enhancements, such as real-time map
 # Logo
 One of these three options:
    
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/11d4f4ce-fc5a-445d-aad4-45834e912532)
 
 
 # Fonts
-- Sixtyfour - https://fonts.google.com/specimen/Sixtyfour?query=sixty  
+- Sixtyfour - https://fonts.google.com/specimen/Sixtyfour?query=sixty 
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/c53a2c6e-41e1-4bcf-94d2-59ca059bc321)
  
-- Workbench - https://fonts.google.com/specimen/Workbench?query=workbench  
  
-- Jacquarda Bastarda 9 - https://fonts.google.com/specimen/Jacquarda+Bastarda+9?query=bastard 
-
+- Workbench - https://fonts.google.com/specimen/Workbench?query=workbench 
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/7be89ea7-5145-43ae-af98-07015ae4488d)
+ 
+ 
+- Jacquarda Bastarda 9 - https://fonts.google.com/specimen/Jacquarda+Bastarda+9?query=bastard
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/aa275c43-bf01-41d1-bbb4-3afae91c4079)
+ 
 
 # Color Palette
-| ¿En qué es usado ahora? | HEX      | Color                         |
-|-------------------------|----------|-------------------------------|
-| Fuente Negra            | `#000000`| <div style="width:30px; height:20px; background-color:#000000;"></div> |
-| Background              | `#212529`| <div style="width:30px; height:20px; background-color:#212529;"></div> |
-| Map BG                  | `#2C3034`| <div style="width:30px; height:20px; background-color:#2C3034;"></div> |
-| Fuente Gris             | `#808080`| <div style="width:30px; height:20px; background-color:#808080;"></div> |
-| Ícono Actual (dragón vs rata) | `#DD263C`| <div style="width:30px; height:20px; background-color:#DD263C;"></div> |
-| Botones                 | `#D62828`| <div style="width:30px; height:20px; background-color:#D62828;"></div> |
-| History y Fuente Blanca | `#FFFFFF`| <div style="width:30px; height:20px; background-color:#FFFFFF;"></div> |
-						
+| ¿En qué es usado ahora?            | HEX         |
+|------------------------------------|-------------|
+| Fuente Negra                       | `#000000`   |
+| Background                         | `#212529`   |
+| Map BG                             | `#2C3034`   |
+| Fuente Gris                        | `#808080`   |
+| Ícono Actual (dragón vs rata)      | `#DD263C`   |
+| Botones                            | `#D62828`   |
+| History y Fuente Blanca            | `#FFFFFF`   |
+
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/78015006-617f-4b34-bd82-4a01d514e175)
+
 
 Miguel left these ones commented. I will put them here if they're needed in the future.
-| Color          | HEX     | Cuadro                                  |
-|----------------|---------|-----------------------------------------|
-| Black          | #333333 | `<div style="background-color:#333333; width:30px; height:20px;"></div>` |
-| Dark Grey      | #212529 | `<div style="background-color:#212529; width:30px; height:20px;"></div>` |
-| Grey           | #454c54 | `<div style="background-color:#454c54; width:30px; height:20px;"></div>` |
-| Brown          | #462e2e | `<div style="background-color:#462e2e; width:30px; height:20px;"></div>` |
-| Brown          | #BCA371 | `<div style="background-color:#BCA371; width:30px; height:20px;"></div>` |
-| Red            | #D62828 | `<div style="background-color:#D62828; width:30px; height:20px;"></div>` |
-| Red            | #ff6f6f | `<div style="background-color:#ff6f6f; width:30px; height:20px;"></div>` |
-| Light grey-blue| #8DA1B9 | `<div style="background-color:#8DA1B9; width:30px; height:20px;"></div>` |
-| Green          | #21D19F | `<div style="background-color:#21D19F; width:30px; height:20px;"></div>` |
+| Color          | HEX         |
+|----------------|-------------|
+| Black          | `#333333`   |
+| Dark Grey      | `#212529`   |
+| Grey           | `#454c54`   |
+| Brown          | `#462e2e`   |
+| Brown          | `#BCA371`   |
+| Red            | `#D62828`   |
+| Red            | `#ff6f6f`   |
+| Light Grey-Blue| `#8DA1B9`   |
+| Green          | `#21D19F`   |
 
