@@ -199,6 +199,88 @@
 - [Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/b07b91ea-3dd3-40d1-b057-77f1e25eb78f)
 
 
+
+# Deliverable 3 
+
+## Week 8
+
+- What did we do last week?
+
+> Esteban: Added treasures and new icons, the treasures show their information at mouse hover too. And of course we had the third workshop.
+
+> Miguel: .
+
+> Sebastián: .
+
+- Did we have any setbacks?
+
+> Esteban: Telemática project :(
+
+> Miguel: .
+
+> Sebastián: .
+
+- What will we do this week?
+
+> Esteban: Who knows, I think I will not be able to progress too much in the project
+
+> Miguel: .
+
+> Sebastián: .
+
+## Week 9
+
+- What did we do last week?
+
+> Esteban: TOO MANY FUNCTIONS, The vacations were great, I progressed too much!, I added this: 8 Tiles to the map with different textures, a new class called Entity that gives herency to Charater and Monster, and a command executer with 5 functions: /move, /attack, /take, /equip and /use
+
+> Miguel: .
+
+> Sebastián: .
+
+- Did we have any setbacks?
+
+> Esteban: Not really. Like I said, the vacations were great
+
+> Miguel: .
+
+> Sebastián: .
+
+- What will we do this week?
+
+> Esteban: Adding a new function to use the level up options for player statistics and weapon statistics
+
+> Miguel: .
+
+> Sebastián: .
+
+## Week 10
+
+- What did we do last week?
+
+> Esteban: We generated some icons and showed them to my friends, so they could choose and give us feedback. Also defined the color palette of the project.
+
+> Miguel: .
+
+> Sebastián: .
+
+- Did we have any setbacks?
+
+> Esteban: TELEMÁTICA, AAAAAAAAAGH, I'm so stressed
+
+> Miguel: .
+
+> Sebastián: .
+
+- What will we do this week?
+
+> Esteban: I think I won't be able to do anything, this time for real.
+
+> Miguel: .
+
+> Sebastián: .
+
+
 ---
 
 
