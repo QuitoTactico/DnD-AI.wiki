@@ -196,7 +196,7 @@
 
 > Sebastián: I will do the component diagram, and help with de data one. Also I'm going to prepare the elevator pitch
 
-![Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/b07b91ea-3dd3-40d1-b057-77f1e25eb78f)
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/744003a1-e2b4-4af4-9da2-bd1865135644)
 
 
 
