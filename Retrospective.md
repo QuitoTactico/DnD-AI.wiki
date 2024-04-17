@@ -1,4 +1,4 @@
-An activity that we have done with the project management guys.
+An activity that we made with the project management guys, they are great. https://padlet.com/scorreah1/retrospectiva-ekqhm1epdaxa0bxx
 
 ![slide1](https://github.com/QuitoTactico/DnD-AI/assets/99926526/b5671fa3-78eb-45eb-86a1-93fdd72ba538)
 ![slide2](https://github.com/QuitoTactico/DnD-AI/assets/99926526/4a2e2c76-fb4e-47f4-bcd0-6d874a83952f)
