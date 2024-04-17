@@ -26,7 +26,7 @@
 
 > Sebastián: I encountered difficulties trying to determine whether monster and character stats should be extracted separately from their original table.
 
-- [Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/2c38eb90-0ee6-48b8-ab82-1d181174340f)
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/2c38eb90-0ee6-48b8-ab82-1d181174340f)
 
 ## Week 2
 
@@ -54,7 +54,7 @@
 
 > Sebastián: This week I will review and discuss with my group about the first deliverable and also investigate about the technologies that we are going to use.
 
-- [Meeting photo link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/6234142b-2133-41b4-893d-b136e6373b7f)
+![Meeting photo link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/6234142b-2133-41b4-893d-b136e6373b7f)
 
 
 ## Week 3
@@ -83,7 +83,7 @@
 
 > Sebastián: This week we will prepare the pitch and the first presentation of the project.
 
-- [Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/65fd47f9-827a-4c4e-9f39-3ce77d037543)
+![Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/65fd47f9-827a-4c4e-9f39-3ce77d037543)
 
 # Deliverable 2
 
@@ -113,8 +113,8 @@
 
 > Sebastián: Learn how to connect ChatGPT with our django project
 
-- [Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/fc77e79e-9ab8-48b5-a1d4-2ee5c17127de)
-- [Meeting with the Project Management team](https://github.com/QuitoTactico/DnD-AI/assets/99926526/1bfb6c5d-088c-4a60-9835-dda315635893)
+![Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/fc77e79e-9ab8-48b5-a1d4-2ee5c17127de)
+![Meeting with the Project Management team](https://github.com/QuitoTactico/DnD-AI/assets/99926526/1bfb6c5d-088c-4a60-9835-dda315635893)
 
 ## Week 5
 
@@ -142,7 +142,7 @@
 
 > Sebastián: Learn about LangChain technology to implement in the project.
 
-- [Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/a1006c45-32cf-4e18-9610-045be82489f4)
+![Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/a1006c45-32cf-4e18-9610-045be82489f4)
 
 ## Week 6
 
@@ -196,7 +196,7 @@
 
 > Sebastián: I will do the component diagram, and help with de data one. Also I'm going to prepare the elevator pitch
 
-- [Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/b07b91ea-3dd3-40d1-b057-77f1e25eb78f)
+![Meeting Photo Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/b07b91ea-3dd3-40d1-b057-77f1e25eb78f)
 
 
 
@@ -228,6 +228,8 @@
 
 > Sebastián: .
 
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/05b7887d-d522-4c5e-aa51-11e438f27348)
+
 ## Week 9
 
 - What did we do last week?
@@ -258,7 +260,7 @@
 
 - What did we do last week?
 
-> Esteban: We generated some icons and showed them to my friends, so they could choose and give us feedback. Also defined the color palette of the project.
+> Esteban: We generated some icons and showed them to my friends, so they could choose and give us feedback. Also defined the color palette of the project. Oh, I forgot, we also did some retrospective with the project management team, you should see that!, was a great retrospective, take this: https://padlet.com/scorreah1/retrospectiva-ekqhm1epdaxa0bxx 
 
 > Miguel: .
 
@@ -280,6 +282,7 @@
 
 > Sebastián: .
 
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/10e85b99-fac8-4c1d-9a5e-5c9d74e43ce0)
 
 ---
 
