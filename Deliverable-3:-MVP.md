@@ -12,7 +12,57 @@
 
 
 # 2. Corporate Image
-[Present the elements that determine the identity of your brand (project). Submit the Logo (it can be an isotype, logotype, logo, etc.), the Slogan, and screenshots of the main interfaces of the product in which it is evident that the elements of your brand identity are already integrated].
+
+## Slogan
+“Level up your game!”
+
+## Logo
+One of these three options:
+   
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/629dea3d-84b3-4099-9e5b-64d568b03db6)
+
+## Fonts
+- Sixtyfour - https://fonts.google.com/specimen/Sixtyfour?query=sixty 
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/c53a2c6e-41e1-4bcf-94d2-59ca059bc321)
+ 
+ 
+- Workbench - https://fonts.google.com/specimen/Workbench?query=workbench 
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/7be89ea7-5145-43ae-af98-07015ae4488d)
+ 
+ 
+- Jacquarda Bastarda 9 - https://fonts.google.com/specimen/Jacquarda+Bastarda+9?query=bastard
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/aa275c43-bf01-41d1-bbb4-3afae91c4079)
+ 
+
+## Color Palette
+| ¿En qué es usado ahora?            | HEX         |
+|------------------------------------|-------------|
+| Fuente Negra                       | `#000000`   |
+| Background                         | `#212529`   |
+| Map BG                             | `#2C3034`   |
+| Fuente Gris                        | `#808080`   |
+| Ícono Actual (dragón vs rata)      | `#DD263C`   |
+| Botones                            | `#D62828`   |
+| History y Fuente Blanca            | `#FFFFFF`   |
+
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/78015006-617f-4b34-bd82-4a01d514e175)
+
+
+Miguel left these ones commented. I will put them here if they're needed in the future.
+| Color          | HEX         |
+|----------------|-------------|
+| Black          | `#333333`   |
+| Dark Grey      | `#212529`   |
+| Grey           | `#454c54`   |
+| Brown          | `#462e2e`   |
+| Brown          | `#BCA371`   |
+| Red            | `#D62828`   |
+| Red            | `#ff6f6f`   |
+| Light Grey-Blue| `#8DA1B9`   |
+| Green          | `#21D19F`   |
+
+## Evidences
+Screenshots of the main interfaces of the product in which it is evident that the elements of your brand identity are already integrated.
 
 
 # 3. Repository
