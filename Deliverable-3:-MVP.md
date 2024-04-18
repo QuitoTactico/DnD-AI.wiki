@@ -128,7 +128,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 ## 5.4. Class Assignments
 https://github.com/QuitoTactico/DnD-AI/wiki/Class-Activities,-Diagrams-and-Models
 
-6. Sprint Review
+# 6. Sprint Review
 
 Sprint Pitch will be made by Esteban during class time.
 
