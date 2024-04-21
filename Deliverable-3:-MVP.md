@@ -62,8 +62,8 @@ Miguel left these ones commented. I will put them here if they're needed in the 
 | Green          | `#21D19F`   |
 
 ## Evidences
-Screenshots of the main interfaces of the product in which it is evident that the elements of your brand identity are already integrated.
-
+The logo and the color palette are being used
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/6063bf0c-071b-45ea-be74-258577a2b688)
 
 # 3. Repository
 
