@@ -1,9 +1,9 @@
 # 1. Architecture & Data
 
 ## 1.1. Deployment Diagram
-![despliegue](https://github.com/QuitoTactico/DnD-AI/assets/99926526/b93ab06d-6f0c-46f7-a693-fd48582f91a1)
+![DeployDiagram](https://github.com/QuitoTactico/DnD-AI/assets/99926526/db19ddf7-8230-49b1-80e4-39bc555a55ae)
 
-[Improve your Deployment Diagram by considering the requirements of this sprint. This diagram illustrates the integration of various system elements, including software, hardware, and networks, to achieve the necessary functionality. Use draw.io, GenMyModel (or similar), ensuring strict adherence to the graphical notation standards of UML. For each node, detail the technologies to be used, including names and, if applicable, versions of those technologies. Indicate explicitly (with text or in the diagram itself) what changes were made (if any).
+We designed it according to the provided guide. Adding the needed libraries, the external API interfaces, and the database tables. Also there are some new components.
 
 
 ## 1.2. Component Diagram 
