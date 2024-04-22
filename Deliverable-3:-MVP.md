@@ -13,7 +13,7 @@
 
 
 ## 1.2. Component Diagram 
-![Imagen de WhatsApp 2024-03-19 a las 22 36 59_83594a1d](https://github.com/QuitoTactico/DnD-AI/assets/99926526/50f39c8c-adf6-4056-b9dc-4292d8c48869)
+![Diagrama de componentes](https://github.com/QuitoTactico/DnD-AI/assets/99479599/5af0d264-0694-4313-95dd-4831dc923386)
 
 [Improve your Component Diagram by considering the requirements of this sprint. This diagram depicts the software modules and their dependency relationships. Enhance the diagram by including a general architectural overview and providing descriptions for each module. Remember that the implementation view should highlight the project's integration aspects. Develop this diagram using draw.io, GenMyModel (or similar) while adhering to the graphical notation rules of UML. Indicate explicitly (with text or in the diagram itself) what changes were made (if any).
 
