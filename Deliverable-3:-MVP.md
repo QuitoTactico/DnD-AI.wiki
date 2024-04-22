@@ -3,7 +3,13 @@
 ## 1.1. Deployment Diagram
 ![DeployDiagram](https://github.com/QuitoTactico/DnD-AI/assets/99926526/b39bd26d-ddf2-4a18-85f1-d068ece58c22)
 
-We designed it according to the provided guide. Adding the needed libraries, the external API interfaces, and the database tables. Also there are some new components.
+> ### **UPDATES:**
+> - We designed it according to the provided guide.
+> - Needed programming language added.
+> - Needed libraries and dependencies added.
+> - External API interfaces added.
+> - Database tables (models) added.
+> - New components added.
 
 
 ## 1.2. Component Diagram 
