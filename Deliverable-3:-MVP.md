@@ -225,5 +225,5 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Class-Activities,-Diagrams-and-Model
 
 Sprint Pitch will be made by Esteban during class time.
 
-- 1. Pitch from a single team member.
-- 2. Demo of functionality by member, they must be the most representative of the problem. Present the requirements developed for this Sprint, remembering that they must be those of greatest value to the final product.]
+1. Pitch from a single team member.
+2. Demo of functionality by member, they must be the most representative of the problem. Present the requirements developed for this Sprint, remembering that they must be those of greatest value to the final product.]
