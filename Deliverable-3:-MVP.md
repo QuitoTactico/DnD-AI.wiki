@@ -8,7 +8,86 @@
 [Improve your Component Diagram by considering the requirements of this sprint. This diagram depicts the software modules and their dependency relationships. Enhance the diagram by including a general architectural overview and providing descriptions for each module. Remember that the implementation view should highlight the project's integration aspects. Develop this diagram using draw.io, GenMyModel (or similar) while adhering to the graphical notation rules of UML. Indicate explicitly (with text or in the diagram itself) what changes were made (if any).
 
 ## 1.3. Data Model
-[Improve your Relational Database Model (RDS). This diagram should be designed using GenMyModel and adhere to the graphical notation rules for RDSs. Accompany the model with a data dictionary in which all elements of the data model are listed and briefly described. Indicate explicitly (with text or in the diagram itself) what changes were made (if any).
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/16f935c9-a686-4a38-9122-ba89595ead92)
+
+
+### Campaign
+Represents a specific adventure or series of events in which players participate. It contains all necessary settings, including map dimensions, narrative context, objectives, and progress tracking. It essentially forms the backdrop against which the game's events unfold.
+- **id (AutoField)**: Unique identifier for the campaign.
+- **name (CharField)**: Name of the campaign.
+- **size_x, size_y (IntegerField)**: Dimensions of the campaign map.
+- **initial_context (CharField)**: Descriptive text providing the backstory or setting of the campaign.
+- **start_date, completion_date (DateTimeField)**: Timestamps for when the campaign starts and optionally completes.
+- **turns (IntegerField)**: Counter for the number of turns that have passed in the campaign.
+- **is_completed (BooleanField)**: Status indicating whether the campaign has been completed.
+- **objective_str (CharField)**: Description of the campaign’s objective.
+
+### Weapon
+Manages all the different types of weapons that characters and monsters can wield. This includes templates for weapon types (like a generic sword) as well as unique instances of weapons (like a legendary sword). Weapons are crucial for combat mechanics, affecting how characters and monsters inflict damage.
+- **id (AutoField)**: Unique identifier for the weapon.
+- **is_template (BooleanField)**: Specifies if the weapon is a template or a specific instance.
+- **name (CharField)**: Name of the weapon.
+- **is_ranged (BooleanField)**: Indicates if the weapon is ranged.
+- **weapon_type, damage_type (CharField)**: Type and nature of the damage the weapon inflicts.
+- **physical_description (CharField)**: Visual description of the weapon.
+- **image (ImageField)**: Image file representing the weapon.
+- **damage, range, range_level_points, durability, level (IntegerField)**: Various statistics describing the weapon's capabilities.
+
+### Entity (Abstract Base Class)
+Serves as a foundation for any character or creature in the game, encapsulating common attributes such as health, strength, and equipment. This model is abstract, meaning it is not used directly but provides a base set of fields and methods that other models inherit.
+- **campaign (ForeignKey)**: Campaign to which the entity belongs.
+- **name, physical_description (CharField)**: Name and physical description of the entity.
+- **weapon (ForeignKey)**: The weapon the entity is wielding.
+- **got_initial_weapon (BooleanField)**: Indicates if the initial weapon setup is completed.
+- **Various Stats (IntegerField)**: Includes max_health, health, strength, intelligence, dexterity, physical and magical resistance, constitution.
+- **x, y (IntegerField)**: Coordinates of the entity on the campaign map.
+- **icon (ImageField)**: Visual representation icon.
+- **inventory (TextField)**: Serialized dictionary representing the entity's inventory.
+
+### Character
+Defines the players' avatars or NPCs (Non-Player Characters) within the game. Characters have unique attributes like playability, story background, and class/race which influence their abilities and roles within the campaign. They engage in actions like fighting, interacting with other characters, and progressing through personal storylines.
+- Inherits all attributes from Entity.
+- **is_playable (BooleanField)**: Specifies if the character is playable or an NPC.
+- **story (CharField)**: Background story of the character.
+- **image (ImageField)**: Image of the character.
+- **character_race, character_class (CharField)**: Race and class of the character, determining specific traits and abilities.
+- **level, exp, exp_top (IntegerField)**: Level and experience metrics managing the growth of the character.
+
+### Monster
+Represents the various creatures and antagonists players encounter throughout the campaign. Monsters can be key to the narrative or just part of the challenges players face. They have similar attributes to characters but are typically not playable and are designed to provide combat challenges and narrative engagement.
+- Inherits all attributes from Entity.
+- **is_key, is_boss (BooleanField)**: Flags indicating if the monster is crucial to campaign progress or is a boss.
+- **monster_race, monster_class (CharField)**: Race and class of the monster, determining specific traits and abilities.
+- **exp_drop (IntegerField)**: Amount of experience points the monster gives when defeated.
+
+### Treasure
+Manages items that can be discovered within the campaign, such as weapons, gold, or other valuable resources. Treasures can be hidden or guarded and provide incentives for exploration and combat. They can also play a role in advancing the plot or character development depending on their significance within the game's story.
+- **id (AutoField)**: Unique identifier for the treasure.
+- **campaign (ForeignKey)**: Campaign the treasure belongs to.
+- **is_key (BooleanField)**: Flag indicating if the treasure is crucial to campaign progress.
+- **treasure_type (CharField)**: Type of treasure (e.g., Bag, Weapon).
+- **weapon (ForeignKey)**: Specific weapon associated with the treasure if applicable.
+- **discovered (BooleanField)**: Indicates if the treasure has been found.
+- **inventory (TextField)**: Serialized dictionary representing the contents of the treasure.
+- **x, y (IntegerField)**: Coordinates of the treasure on the campaign map.
+- **icon (ImageField)**: Visual representation icon.
+
+### History
+Records significant events and changes within the campaign. This model can track everything from combat results to narrative developments, serving as a log or diary of the campaign’s progress. This is especially useful for maintaining continuity and providing players with a recap of past events.
+- **id (AutoField)**: Unique identifier for the history entry.
+- **campaign (ForeignKey)**: Campaign related to the history entry.
+- **is_key, is_image (BooleanField)**: Flags indicating if the entry is crucial or contains an image.
+- **author (CharField)**: Creator of the entry.
+- **text (CharField)**: Text content of the history entry.
+- **color (CharField)**: Color associated with the entry.
+- **date (DateTimeField)**: Timestamp of the entry.
+
+### Tile
+Represents a single unit of space on the campaign’s map. Each tile has a type that affects its interaction with entities (e.g., grass, water, mountain). This model is essential for visually and functionally designing the game's environment, affecting movement and the placement of characters, monsters, and treasures.
+- **id (AutoField)**: Unique identifier for the tile.
+- **campaign (ForeignKey)**: Campaign the tile belongs to.
+- **tile_type (CharField)**: Type of tile, e.g., grass, water, etc.
+- **x, y (IntegerField)**: Coordinates of the tile on the campaign map.
 
 
 # 2. Corporate Image
