@@ -135,15 +135,15 @@ Finally, we decided for the dragon vs rat one, in this two presentations:
  
 
 ## Color Palette
-| ¿En qué es usado ahora?            | HEX         |
-|------------------------------------|-------------|
-| Fuente Negra                       | `#000000`   |
-| Background                         | `#212529`   |
-| Map BG                             | `#2C3034`   |
-| Fuente Gris                        | `#808080`   |
-| Ícono Actual (dragón vs rata)      | `#DD263C`   |
-| Botones                            | `#D62828`   |
-| History y Fuente Blanca            | `#FFFFFF`   |
+| Where it's used?                 | HEX         |
+|----------------------------------|-------------|
+| Black font                       | `#000000`   |
+| Background                       | `#212529`   |
+| Map background                   | `#2C3034`   |
+| Gray font                        | `#808080`   |
+| Actual icon (dragon vs rat)      | `#DD263C`   |
+| Buttons                          | `#D62828`   |
+| History and white font           | `#FFFFFF`   |
 
 ![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/78015006-617f-4b34-bd82-4a01d514e175)
 
@@ -162,7 +162,7 @@ Miguel left these ones commented. I will put them here if they're needed in the 
 | Green          | `#21D19F`   |
 
 ## Evidences
-The logo and the color palette are being used
+The logo and the color palette are being used in the game interface.
 ![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/6063bf0c-071b-45ea-be74-258577a2b688)
 
 # 3. Repository
@@ -175,11 +175,6 @@ The logo and the color palette are being used
 
 https://www.youtube.com/watch?v=kHyDvGl2Yt0
 
-Add the link to the video, ensuring access (YouTube, Vimeo).
-•	All members must appear at some point in the video.
-•	Length of the video: 00:04:00 to 00:05:00 minutes.
-
-Video structure:
 1.	Pitch, presented by ONE of the members [00:01:00 minute].
 •	Team members
 •	Project name
@@ -189,8 +184,6 @@ Video structure:
 2.	Brief explanation (but not reading) of the requirements addressed for this delivery [00:01:00 minute].
 3.	Evidence of compliance with planned requirements for this iteration [00:02:00 minutes].
 4.	Evidence of the Product Owner's and/or potential users' perceptions [00:01:00 minutes]. 
-
-
 
 # 5. Project management  
 
