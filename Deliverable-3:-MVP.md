@@ -83,7 +83,12 @@ Manages items that can be discovered within the campaign, such as weapons, gold,
 - `id (AutoField)`: Unique identifier for the treasure.
 - `campaign (ForeignKey)`: Campaign the treasure belongs to.
 - `is_key (BooleanField)`: Flag indicating if the treasure is crucial to campaign progress.
-- `treasure_type (CharField)
+- `treasure_type (CharField)`: Type of treasure (e.g., Bag, Weapon).
+- `weapon (ForeignKey)`: Specific weapon associated with the treasure if applicable.
+- `discovered (BooleanField)`: Indicates if the treasure has been found.
+- `inventory (TextField)`: Serialized dictionary representing the contents of the treasure.
+- `x, y (IntegerField)`: Coordinates of the treasure on the campaign map.
+- `icon (ImageField)`: Visual representation icon.
 
 ### History
 Records significant events and changes within the campaign. This model can track everything from combat results to narrative developments, serving as a log or diary of the campaign’s progress. This is especially useful for maintaining continuity and providing players with a recap of past events.
