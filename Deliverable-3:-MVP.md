@@ -13,13 +13,13 @@
 
 
 ## 1.2. Component Diagram 
-![Component Diagram 2 - DnD AI](https://github.com/QuitoTactico/DnD-AI/assets/99479599/647c1ab4-f839-4385-96fd-ee2915dc5634)
+![Component Diagram 2 - DnD AI](https://github.com/QuitoTactico/DnD-AI/assets/99926526/45813755-9817-4a67-9457-35d761b96c4b)
 
 > ### **UPDATES:**
 > - Changed the diagram composition entirely by using the system functionalities as components.
-> - Used the "Game" component as the main aspect of the diagram.
+> - Using the "Game" component as the main aspect of the diagram.
 > - Specified the Functional Requirements that are produced by each functionality and which component uses it.
-> - Give a little description of each Functional Requirement.
+> - Small description of each Functional Requirement added.
 > - Added the inputs from the user and which component needs them.
 
 ## 1.3. Data Model
