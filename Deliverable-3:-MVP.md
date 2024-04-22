@@ -195,7 +195,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 - What should we continue to do (best practices)?
 
-> Esteban: Working with passion, that literally carried the process all the time. Using good practices at coding made the things understandable for the rest of us. Reporting the things that we were doing was very useful.
+> Esteban: Working with passion, that literally carried the process all the time. Using good practices at coding made the things understandable for the rest of us. Reporting the things that we were doing was very useful. Always testing before adding to the main prevented us so many problems, "destroying production" like the people says. Being cautelous with the database, this time we didn't corrupted it! XD.
 
 > Miguel: .
 
