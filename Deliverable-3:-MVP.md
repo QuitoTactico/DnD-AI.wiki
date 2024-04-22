@@ -212,7 +212,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: Developing in the branches of each of us, keeping the main one intact. Discussing how we want the page to look, where each thing will be and how the users are going to interact with it. Asking for help to others members of the group (But not too much).
 
 - What should we start doing (process improvements)?
 
@@ -220,7 +220,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: Indeed, a better distribution of the work. I think Esteban is working a lot on the project and I, personally, not too much. And I feel a little bad about it. We should assign better the tasks for each one of us, and make them progressively. And then share progress in detail with the other members of the group. Also we should organize better the files of the project.
 
 - What should we stop doing (process problems and bottlenecks)?
 
@@ -228,7 +228,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: We should assign better the responsabilities for each of us. 
 
 
 ## 5.4. Class Assignments
