@@ -23,7 +23,7 @@
 > - Added the inputs from the user and which component needs them.
 
 ## 1.3. Data Model
-![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/9b9a1587-035a-4f4b-a81b-f4cacf7d8bfb)
+![DnD_AI_models-photoaidcom-invert](https://github.com/QuitoTactico/DnD-AI/assets/99926526/84db562e-c9dc-4c43-beba-24de6aa5581c)
 
 > If the text is too small for reading in your computer, please open it in another window to zoom on it.
 > - [Image Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/9b9a1587-035a-4f4b-a81b-f4cacf7d8bfb)
