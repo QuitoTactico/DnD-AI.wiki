@@ -10,7 +10,7 @@
 ## 1.3. Data Model
 ![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/16f935c9-a686-4a38-9122-ba89595ead92)
 
-> The image is too big, please open it in another window.
+> The image is too big, please open it in another window to zoom on it.
 [Image Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/16f935c9-a686-4a38-9122-ba89595ead92)
 
 ### Campaign
