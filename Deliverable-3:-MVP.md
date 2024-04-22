@@ -13,7 +13,7 @@
 
 
 ## 1.2. Component Diagram 
-![Component Diagram 2 - DnD AI](https://github.com/QuitoTactico/DnD-AI/assets/99926526/45813755-9817-4a67-9457-35d761b96c4b)
+![Component Diagram 2 - DnD AI](https://github.com/QuitoTactico/DnD-AI/assets/99926526/c1ba0069-c5f6-43db-8d6b-b998c90261fa)
 
 > ### **UPDATES:**
 > - Changed the diagram composition entirely by using the system functionalities as components.
