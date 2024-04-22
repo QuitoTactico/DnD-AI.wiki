@@ -12,10 +12,11 @@
 [Improve your Component Diagram by considering the requirements of this sprint. This diagram depicts the software modules and their dependency relationships. Enhance the diagram by including a general architectural overview and providing descriptions for each module. Remember that the implementation view should highlight the project's integration aspects. Develop this diagram using draw.io, GenMyModel (or similar) while adhering to the graphical notation rules of UML. Indicate explicitly (with text or in the diagram itself) what changes were made (if any).
 
 ## 1.3. Data Model
-![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/c9c09b7b-568a-4fd9-adc1-6e218ad4847d)
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/ea6cc76d-a53b-4900-939e-74ea8178ee6c)
 
-> The image is too big, please open it in another window to zoom on it.
-[Image Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/16f935c9-a686-4a38-9122-ba89595ead92)
+> If the text is too small for reading in your computer, please open it in another window to zoom on it.
+- [Image Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/ea6cc76d-a53b-4900-939e-74ea8178ee6c)
+- [Another version with less intersections for a better understanding. Too width to put it here.](https://github.com/QuitoTactico/DnD-AI/assets/99926526/16f935c9-a686-4a38-9122-ba89595ead92)
 
 ### Campaign
 Represents a specific adventure or series of events in which players participate. It contains all necessary settings, including map dimensions, narrative context, objectives, and progress tracking. It essentially forms the backdrop against which the game's events unfold.
