@@ -15,8 +15,8 @@
 ![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/9b9a1587-035a-4f4b-a81b-f4cacf7d8bfb)
 
 > If the text is too small for reading in your computer, please open it in another window to zoom on it.
-- [Image Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/9b9a1587-035a-4f4b-a81b-f4cacf7d8bfb)
-- [Another version with less intersections for a better understanding. Too width to put it here.](https://github.com/QuitoTactico/DnD-AI/assets/99926526/16f935c9-a686-4a38-9122-ba89595ead92)
+> - [Image Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/9b9a1587-035a-4f4b-a81b-f4cacf7d8bfb)
+> - [Another version with less intersections for a better understanding. Too width to put it here.](https://github.com/QuitoTactico/DnD-AI/assets/99926526/16f935c9-a686-4a38-9122-ba89595ead92)
 
 ### Campaign
 Represents a specific adventure or series of events in which players participate. It contains all necessary settings, including map dimensions, narrative context, objectives, and progress tracking. It essentially forms the backdrop against which the game's events unfold.
@@ -190,7 +190,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 - What should we continue to do (best practices)?
 
-> Esteban: .
+> Esteban: Working with passion, that literally carried the process all the time. Using good practices at coding made the things understandable for the rest of us. Reporting the things that we were doing was very useful.
 
 > Miguel: .
 
@@ -198,7 +198,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 - What should we start doing (process improvements)?
 
-> Esteban: .
+> Esteban: A better distribution of work. Maybe I work too much, but, I worked everytime I had free time, because I loved this project. Also this was something I wanted to present to my friends, so... It had to be the best thing it could be.
 
 > Miguel: .
 
@@ -206,7 +206,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 - What should we stop doing (process problems and bottlenecks)?
 
-> Esteban: .
+> Esteban: NOT RESTING ENOUGH TIME, I'm dying!. Waiting to another member to finish his work to continue, not searching for alternative works to do while waiting. That could be solved with a better planning of responsabilities, they needed to be grouped better. But is understandable, we didn't knew how to do some of these responsabilities, or what does we needed to develop them.
 
 > Miguel: .
 
