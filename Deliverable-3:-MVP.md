@@ -1,10 +1,14 @@
 # 1. Architecture & Data
 
 ## 1.1. Deployment Diagram
+![despliegue](https://github.com/QuitoTactico/DnD-AI/assets/99926526/b93ab06d-6f0c-46f7-a693-fd48582f91a1)
+
 [Improve your Deployment Diagram by considering the requirements of this sprint. This diagram illustrates the integration of various system elements, including software, hardware, and networks, to achieve the necessary functionality. Use draw.io, GenMyModel (or similar), ensuring strict adherence to the graphical notation standards of UML. For each node, detail the technologies to be used, including names and, if applicable, versions of those technologies. Indicate explicitly (with text or in the diagram itself) what changes were made (if any).
 
 
 ## 1.2. Component Diagram 
+![Imagen de WhatsApp 2024-03-19 a las 22 36 59_83594a1d](https://github.com/QuitoTactico/DnD-AI/assets/99926526/50f39c8c-adf6-4056-b9dc-4292d8c48869)
+
 [Improve your Component Diagram by considering the requirements of this sprint. This diagram depicts the software modules and their dependency relationships. Enhance the diagram by including a general architectural overview and providing descriptions for each module. Remember that the implementation view should highlight the project's integration aspects. Develop this diagram using draw.io, GenMyModel (or similar) while adhering to the graphical notation rules of UML. Indicate explicitly (with text or in the diagram itself) what changes were made (if any).
 
 ## 1.3. Data Model
@@ -153,6 +157,8 @@ The logo and the color palette are being used
 - https://github.com/QuitoTactico/DnD-AI/blob/main/README.md
 
 # 4. Video
+
+https://www.youtube.com/watch?v=kHyDvGl2Yt0
 
 Add the link to the video, ensuring access (YouTube, Vimeo).
 •	All members must appear at some point in the video.
