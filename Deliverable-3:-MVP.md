@@ -1,7 +1,7 @@
 # 1. Architecture & Data
 
 ## 1.1. Deployment Diagram
-![DeployDiagram](https://github.com/QuitoTactico/DnD-AI/assets/99926526/db19ddf7-8230-49b1-80e4-39bc555a55ae)
+![DeployDiagram](https://github.com/QuitoTactico/DnD-AI/assets/99926526/b39bd26d-ddf2-4a18-85f1-d068ece58c22)
 
 We designed it according to the provided guide. Adding the needed libraries, the external API interfaces, and the database tables. Also there are some new components.
 
