@@ -108,9 +108,18 @@ Represents a single unit of space on the campaign’s map. Each tile has a type 
 “Level up your game!”
 
 ## Logo
-One of these three options:
+We had these three options:
    
 ![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/629dea3d-84b3-4099-9e5b-64d568b03db6)
+
+Finally, we decided for the dragon vs rat one, in this two presentations:
+
+### Text below
+![DnD_down](https://github.com/QuitoTactico/DnD-AI/assets/99926526/8b47517c-b034-4ac9-af46-93ee03301d9d)
+
+### Text at the right
+![DnD_right](https://github.com/QuitoTactico/DnD-AI/assets/99926526/4d6d51e3-b9a7-4e5f-9382-c591a6f56298)
+
 
 ## Fonts
 - Sixtyfour - https://fonts.google.com/specimen/Sixtyfour?query=sixty 
@@ -121,7 +130,7 @@ One of these three options:
 ![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/7be89ea7-5145-43ae-af98-07015ae4488d)
  
  
-- Jacquarda Bastarda 9 - https://fonts.google.com/specimen/Jacquarda+Bastarda+9?query=bastard
+- Jacquarda Bastarda 9 (not used yet, it will be used on some info menus and the guide) - https://fonts.google.com/specimen/Jacquarda+Bastarda+9?query=bastard
 ![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/aa275c43-bf01-41d1-bbb4-3afae91c4079)
  
 
