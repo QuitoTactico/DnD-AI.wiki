@@ -30,6 +30,7 @@
 > - [Another version with less intersections for a better understanding. Too width to put it here.](https://github.com/QuitoTactico/DnD-AI/assets/99926526/16f935c9-a686-4a38-9122-ba89595ead92)
 
 > ### **UPDATES:**
+> - **Entity** abstract interface created. It encapsulates many common attributes and functions between Character and Monster.
 > - **Tiles** model created.
 > - **Campaign** model created.
 > - **Forean keys** from Entity (Character and Monster), Treasures, History and Tiles, to Campaign were added.
