@@ -18,10 +18,10 @@
 > - [Image Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/9b9a1587-035a-4f4b-a81b-f4cacf7d8bfb)
 > - [Another version with less intersections for a better understanding. Too width to put it here.](https://github.com/QuitoTactico/DnD-AI/assets/99926526/16f935c9-a686-4a38-9122-ba89595ead92)
 
-### **UPDATES:**
-- **Tiles** model created.
-- **Campaign** model created.
-- **Forean keys** from Entity (Character and Monster), Treasures, History and Tiles, to Campaign were added.
+> ### **UPDATES:**
+> - **Tiles** model created.
+> - **Campaign** model created.
+> - **Forean keys** from Entity (Character and Monster), Treasures, History and Tiles, to Campaign were added.
 
 ### Campaign
 Represents a specific adventure or series of events in which players participate. It contains all necessary settings, including map dimensions, narrative context, objectives, and progress tracking. It essentially forms the backdrop against which the game's events unfold.
