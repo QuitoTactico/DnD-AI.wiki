@@ -19,7 +19,8 @@
 > - Changed the diagram composition entirely by using the system functionalities as components.
 > - Used the "Game" component as the main aspect of the diagram.
 > - Specified the Functional Requirements that are produced by each functionality and which component uses it.
-> - Give a little description of each Functional Requeriment.
+> - Give a little description of each Functional Requirement.
+> - Added the inputs from the user and which component needs them.
 
 ## 1.3. Data Model
 ![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/9b9a1587-035a-4f4b-a81b-f4cacf7d8bfb)
