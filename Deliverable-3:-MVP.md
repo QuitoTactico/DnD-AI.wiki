@@ -12,10 +12,10 @@
 [Improve your Component Diagram by considering the requirements of this sprint. This diagram depicts the software modules and their dependency relationships. Enhance the diagram by including a general architectural overview and providing descriptions for each module. Remember that the implementation view should highlight the project's integration aspects. Develop this diagram using draw.io, GenMyModel (or similar) while adhering to the graphical notation rules of UML. Indicate explicitly (with text or in the diagram itself) what changes were made (if any).
 
 ## 1.3. Data Model
-![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/ea6cc76d-a53b-4900-939e-74ea8178ee6c)
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/9b9a1587-035a-4f4b-a81b-f4cacf7d8bfb)
 
 > If the text is too small for reading in your computer, please open it in another window to zoom on it.
-- [Image Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/ea6cc76d-a53b-4900-939e-74ea8178ee6c)
+- [Image Link](https://github.com/QuitoTactico/DnD-AI/assets/99926526/9b9a1587-035a-4f4b-a81b-f4cacf7d8bfb)
 - [Another version with less intersections for a better understanding. Too width to put it here.](https://github.com/QuitoTactico/DnD-AI/assets/99926526/16f935c9-a686-4a38-9122-ba89595ead92)
 
 ### Campaign
