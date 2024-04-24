@@ -186,7 +186,9 @@ The logo and the color palette are being used in the game interface.
 # 4. Video
 
 https://www.youtube.com/watch?v=wstDAuMiXww
-![video](https://www.youtube.com/watch?v=wstDAuMiXww)
+
+[![alt text](https://img.youtube.com/vi/wstDAuMiXww/0.jpg)](https://www.youtube.com/watch?v=wstDAuMiXww)
+
 
 # 5. Project management  
 
