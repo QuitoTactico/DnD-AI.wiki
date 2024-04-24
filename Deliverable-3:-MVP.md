@@ -204,7 +204,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Esteban: Working with passion, that literally carried the process all the time. Using good practices at coding made the things understandable for the rest of us. Reporting the things that we were doing was very useful. Always testing before adding to the main prevented us so many problems, "destroying production" like the people says. Being cautelous with the database, this time we didn't corrupted it! XD.
 
-> Miguel: .
+> Miguel: We keep meeting like we planed, which is good. Using Slack and GitHub helps us talk and keep track of our codes. When we look at each other’s work, we find mistakes and learn. Also, celebrating when we do something good makes everyone happy!
 
 > Sebastián: Developing in the branches of each of us, keeping the main one intact. Discussing how we want the page to look, where each thing will be and how the users are going to interact with it. Asking for help to others members of the group (But not too much).
 
@@ -212,7 +212,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Esteban: A better distribution of work. Maybe I work too much, but, I worked everytime I had free time, because I loved this project. Also this was something I wanted to present to my friends, so... It had to be the best thing it could be.
 
-> Miguel: .
+> Miguel: We should use automatic tests. Now, we test by hand, which takes lots of time and we still miss things. We also should code together more, so evryone learns and helps
 
 > Sebastián: Indeed, a better distribution of the work. I think Esteban is working a lot on the project and I, personally, not too much. And I feel a little bad about it. We should assign better the tasks for each one of us, and make them progressively. And then share progress in detail with the other members of the group. Also we should organize better the files of the project.
 
@@ -220,7 +220,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Esteban: NOT RESTING ENOUGH TIME, I'm dying!. Waiting to another member to finish his work to continue, not searching for alternative works to do while waiting. That could be solved with a better planning of responsabilities, they needed to be grouped better. But is understandable, we didn't knew how to do some of these responsabilities, or what does we needed to develop them.
 
-> Miguel: .
+> Miguel: We try to do too much at once and get tired. Our code gets messy. We shouldn’t skip checking each other’s work, even if we’re in a hurry. We need to stick to our rules, even when we have deadlines
 
 > Sebastián: We should assign better the responsabilities for each of us. 
 
