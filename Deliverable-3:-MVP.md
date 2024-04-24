@@ -185,17 +185,8 @@ The logo and the color palette are being used in the game interface.
 
 # 4. Video
 
-https://www.youtube.com/watch?v=kHyDvGl2Yt0
-
-1.	Pitch, presented by ONE of the members [00:01:00 minute].
-•	Team members
-•	Project name
-•	Problem
-•	Solution
-•	Where you are and where you want to go. 
-2.	Brief explanation (but not reading) of the requirements addressed for this delivery [00:01:00 minute].
-3.	Evidence of compliance with planned requirements for this iteration [00:02:00 minutes].
-4.	Evidence of the Product Owner's and/or potential users' perceptions [00:01:00 minutes]. 
+https://www.youtube.com/watch?v=wstDAuMiXww
+![video](https://www.youtube.com/watch?v=wstDAuMiXww)
 
 # 5. Project management  
 
