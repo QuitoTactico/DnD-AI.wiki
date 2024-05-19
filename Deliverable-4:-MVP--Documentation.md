@@ -44,10 +44,10 @@ Yes, kinda informal, but this is very effective at attracting our main public
 
 ## 3.1. Deployment View
 
-
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/86e26b31-1d0f-42b1-9711-fd7c978d79df)
 
 > ### **UPDATES:**
-> - Map generator added
+> - There's no updates.
 
 ## 3.2. Implementation View
 
@@ -67,14 +67,12 @@ Yes, kinda informal, but this is very effective at attracting our main public
 
 # 4. Usability Analysis
 
-[//]: # "Perform a usability analysis of the solution. Capture information of users interacting with the solution and fill in the following table."
-
 ## 4.1. Usability Analysis Table
 
 | Comment / Observation | Possible Improvement Action | Improvement Implementation (Yes / No) |
 |-----------------------|------------------------------|--------------------------------------|
-| Example comment 1     | Example improvement action 1 | Yes                                  |
-| Example comment 2     | Example improvement action 2 | No                                   |
+| There are no fishes   | Adding fishes and water tiles | No yet                              |
+| The image generation is too slow | Using image generation in less actions | Yes             |
 
 # 5. Future Work
 
