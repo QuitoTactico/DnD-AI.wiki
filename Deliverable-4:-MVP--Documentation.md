@@ -25,6 +25,11 @@
 | FR19                   | The campaign generator must be coherent with the past events.                           | Yes                  |
 | FR20                   | The game progress needs to be saved.                                                    | Yes                  |
 
+FR09 and FR12 were not implemented because of this:
+
+- ´FR09´: Every implemented possible action is avaliable at anytime, this was unnecesary, and implementing it would be annoying to the players.
+- ´FR12´: There's no audio interpreter capable to recognize perfectly all the player voices using their hardware conditions. Trying this, will make the game recognicing desired actions so badly, that the players will want to quit by the frustration. With so many mistakes and things to lose... This will not be reachable, until a better model is published than ours.
+
 # 2. Infographic
 
 [//]: # "Make an Infographic of the Product/Service, which should contain the following parts: 1. Product Name 2. Authors + University 3. Problem it solves 4. Product description 5. Innovation, Differentiators, Product Benefits"
