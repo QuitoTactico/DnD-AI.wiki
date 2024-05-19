@@ -2,10 +2,30 @@
 
 [//]: # "List all functional requirements from Deliverable 1 and indicate which were developed and which were not. If new requirements were defined in the project's development, add them to this table as well. The requirements must be written in the correct format."
 
-| Requirement identifier | Requirement | Developed (Yes / No) |
-|------------------------|-------------|-----------------------|
-| REQ001                 | Example 1   | Yes                   |
-| REQ002                 | Example 2   | No                    |
+Here's the updated table with the example requirements deleted and the correct status for FR09 and FR12:
+
+| Requirement ID | Requirement                                                                            | Developed?|
+|------------------------|----------------------------------------------------------------------------------------|----------------------|
+| FR01                   | If the player wants to do certain action, the dice roller must output an integer number between 1 and 20. | Yes                  |
+| FR02                   | When executing important actions, the campaign generator must continue the story.       | Yes                  |
+| FR03                   | The map should show interactive items.                                                  | Yes                  |
+| FR04                   | Character creation interface.                                                          | Yes                  |
+| FR05                   | Generate illustrations for the player's icons using AI.                                 | Yes                  |
+| FR06                   | The player Interface must show the player's actual stats.                               | Yes                  |
+| FR07                   | "Epic scenes" shown as AI generated images.                                             | Yes                  |
+| FR08                   | Show the current situation in the campaign, enabling it to progress.                    | Yes                  |
+| FR09                   | The interface's console must show the available recommended actions.                    | No                   |
+| FR10                   | When creating a game, the system must generate at least three possible initial stories.  | Yes                  |
+| FR11                   | To start a game, the player should be able to select between the three initial story options that were generated. | Yes                  |
+| FR12                   | Receive the input as an audio to control the character.                                 | No                   |
+| FR13                   | Map visualizer with players and monsters icons.                                         | Yes                  |
+| FR14                   | Natural language interpreter and categorizer, to play using common writing.             | Yes                  |
+| FR15                   | The interface must be intuitive enough to play without major difficulty.                | Yes                  |
+| FR16                   | Battle calculator between player and monster, that uses dice roll.                      | Yes                  |
+| FR17                   | Generate the campaign's map to play.                                                    | Yes                  |
+| FR18                   | Moving the character with the WASD keys.                                                | Yes                  |
+| FR19                   | The campaign generator must be coherent with the past events.                           | Yes                  |
+| FR20                   | The game progress needs to be saved.                                                    | Yes                  |
 
 # 2. Infographic
 
