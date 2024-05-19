@@ -2,8 +2,6 @@
 
 [//]: # "List all functional requirements from Deliverable 1 and indicate which were developed and which were not. If new requirements were defined in the project's development, add them to this table as well. The requirements must be written in the correct format."
 
-Here's the updated table with the example requirements deleted and the correct status for FR09 and FR12:
-
 | Requirement ID | Requirement                                                                            | Developed?|
 |------------------------|----------------------------------------------------------------------------------------|----------------------|
 | FR01                   | If the player wants to do certain action, the dice roller must output an integer number between 1 and 20. | Yes                  |
@@ -33,11 +31,7 @@ Here's the updated table with the example requirements deleted and the correct s
 
 ## 2.1. Product/Service Infographic
 
-1. **Product Name:** [Product Name]
-2. **Authors + University:** [Authors + University]
-3. **Problem it solves:** [Problem it solves]
-4. **Product Description:** [Product Description]
-5. **Innovation, Differentiators, Product Benefits:** [Innovation, Differentiators, Product Benefits]
+![DnD_AI_Infographic](https://github.com/QuitoTactico/DnD-AI/assets/99926526/97e60275-bb2d-4b44-b4d1-27430cd03770)
 
 # 3. System Design
 
@@ -84,7 +78,7 @@ Here's the updated table with the example requirements deleted and the correct s
 
 ## 6.1. Repository Link
 
-[Link to GitHub or AzureDevOps repository]
+https://github.com/QuitoTactico/DnD-AI/
 
 ### 6.1.1. README
 
@@ -106,19 +100,13 @@ Here's the updated table with the example requirements deleted and the correct s
 
 # 8. Project Management
 
-[//]: # "8.1. Backlog"
-
 ## 8.1. Backlog
 
-[Backlog]
-
-[//]: # "8.2. Weekly Meetings"
+https://github.com/users/QuitoTactico/projects/1/views/1
 
 ## 8.2. Weekly Meetings
 
-[Weekly Meetings]
-
-[//]: # "8.3. Retrospective"
+https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 ## 8.3. Retrospective
 
