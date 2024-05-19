@@ -38,25 +38,30 @@ FR09 and FR12 were not implemented because of this:
 
 ![DnD_AI_Infographic](https://github.com/QuitoTactico/DnD-AI/assets/99926526/97e60275-bb2d-4b44-b4d1-27430cd03770)
 
-# 3. System Design
+Yes, kinda informal, but this is very effective at attracting our main public
 
-[//]: # "3.1. Deployment View"
+# 3. System Design
 
 ## 3.1. Deployment View
 
-[Deployment Diagram]
 
-[//]: # "3.2. Implementation View"
+
+> ### **UPDATES:**
+> - Map generator added
 
 ## 3.2. Implementation View
 
-[Component Diagram]
+![Component Diagram 2 - DnD AI](https://github.com/QuitoTactico/DnD-AI/assets/99926526/41ecd0d0-a5cc-444f-b77d-b8d110da7528)
 
-[//]: # "3.3. Data Model"
+> ### **UPDATES:**
+> - There's no updates.
 
 ## 3.3. Data Model
 
-[Data Model]
+![DnD_AI_models-photoaidcom-invert](https://github.com/QuitoTactico/DnD-AI/assets/99926526/84db562e-c9dc-4c43-beba-24de6aa5581c)
+
+> ### **UPDATES:**
+> - There's no updates.
 
 # 4. Usability Analysis
 
