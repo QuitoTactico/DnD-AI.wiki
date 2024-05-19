@@ -27,8 +27,8 @@
 
 FR09 and FR12 were not implemented because of this:
 
-- ´FR09´: Every implemented possible action is avaliable at anytime, this was unnecesary, and implementing it would be annoying to the players.
-- ´FR12´: There's no audio interpreter capable to recognize perfectly all the player voices using their hardware conditions. Trying this, will make the game recognicing desired actions so badly, that the players will want to quit by the frustration. With so many mistakes and things to lose... This will not be reachable, until a better model is published than ours.
+- `FR09`: Every implemented possible action is avaliable at anytime, this was unnecesary, and implementing it would be annoying to the players.
+- `FR12`: There's no audio interpreter capable to recognize perfectly all the player voices using their hardware conditions. Trying this, will make the game recognicing desired actions so badly, that the players will want to quit by the frustration. With so many mistakes and things to lose... This will not be reachable, until a better model is published than ours.
 
 # 2. Infographic
 
