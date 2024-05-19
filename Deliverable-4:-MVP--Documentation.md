@@ -58,10 +58,12 @@ Yes, kinda informal, but this is very effective at attracting our main public
 
 ## 3.3. Data Model
 
-![DnD_AI_models-photoaidcom-invert](https://github.com/QuitoTactico/DnD-AI/assets/99926526/84db562e-c9dc-4c43-beba-24de6aa5581c)
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/d21830d8-146c-4c58-babd-e31f6f464096)
 
 > ### **UPDATES:**
-> - There's no updates.
+> - objectives_remaining added on Campaign
+> - achievements added on Campaign
+> - initial_context renamed to initial_story added on Campaign
 
 # 4. Usability Analysis
 
