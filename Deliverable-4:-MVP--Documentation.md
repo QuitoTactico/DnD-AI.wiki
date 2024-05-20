@@ -118,7 +118,7 @@ https://github.com/QuitoTactico/DnD-AI/
 
 ### 6.1.1. README
 
-- Libraries Required:
+#### 6.1.1.1 Libraries Required:
 
 This libraries are also written in requirements.txt
 ```
@@ -142,12 +142,41 @@ Use this to install the libraries, execute it on the root folder of the project
 pip install -r "requirements.txt"
 ```
 
-- Commands to Run the Program:
+#### 6.1.1.2 Commands to Run the Program:
 
 ```
 python manage.py runserver   # on windows
 python3 manage.py runserver  # on linux
 ```
+
+#### 6.1.1.3 AI usage requirements
+
+- For image generation is needed either a `OpenAI API key` or a `HuggingFace API key`.  
+- For action interpretation, storytelling and campaign's info providing, a `Google Gemini API key` is needed. OpenAI GPT option will be re-added in the future.
+
+You can provide this keys either creating a file called `api_keys.env` on the root dir of the project.
+
+```
+# api_keys.env
+# on root dir of the project
+
+openai_api_key = 
+hf_api_key = 
+gemini_api_key = 
+```
+
+Or a file called `API.py` on `/DnD_AI/` (the application, not the project). At the same level of `functions_AI.py`, the file that uses the api keys.
+```
+# API.py
+# on same folder as /DnD_AI/functions_AI.py
+
+openai_api_key = " "
+hf_api_key = " "
+gemini_api_key = " "
+```
+
+In any case, `the game is still playable with some (or none) of the API keys`. While AI generated images being replaced with placeholder images and action inputs not being interpreted, but supporting the use of commands instead.
+
 
 # 7. Video
 
