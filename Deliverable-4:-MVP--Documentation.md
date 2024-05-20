@@ -192,7 +192,9 @@ In any case, `the game is still playable with some (or none) of the API keys`. W
 
 ## 7.1. Video Link
 
-[Link to the video]
+https://www.youtube.com/watch?v=wstDAuMiXww
+
+[![alt text](https://img.youtube.com/vi/wstDAuMiXww/0.jpg)](https://www.youtube.com/watch?v=wstDAuMiXww)
 
 # 8. Project Management
 
