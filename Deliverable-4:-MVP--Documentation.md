@@ -109,8 +109,12 @@ Yes, kinda informal, but this is very effective at attracting our main public
 - Ability to use the same character on another campaign if you want to
 - Account system, only you can use your character
 - Voice recognition to play by just talking (faster and with better quality than our past tries)
+- Effects or states for the weapons, to make more damage or inflict damage through several turns, like lightning powder or venom
+- Potions to cure this effects or states 
+- More damage types
+- Adding Evade, Constitution, Recursiveness, Luck, Charisma and Wisdom to the statisics
 
-But guess what, even with so much non-implemented functionalities, we developed a very complete and nice game experience, that's great, isn't?
+But guess what, even with so much non-implemented functionalities, we developed a very complete and nice game experience, and this future functionalities are relatively easy to implement with the things we have already, that's great!, isn't?
 
 # 6. Repository
 
