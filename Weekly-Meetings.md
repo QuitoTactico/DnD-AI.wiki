@@ -296,7 +296,7 @@
 
 - Did we have any setbacks?
 
-> Esteban: .
+> Esteban: Telemática.
 
 > Miguel: .
 
@@ -324,7 +324,7 @@
 
 - Did we have any setbacks?
 
-> Esteban: .
+> Esteban: Not really, I enjoyed this week
 
 > Miguel: .
 
@@ -342,7 +342,7 @@
 
 - What did we do last week?
 
-> Esteban: Finalized player selection, upgraded the campaign selection process, improved the loading function, and addressed issues with attack image generation.
+> Esteban: I completed player selection, upgraded the campaign selection process, improved the loading function, and addressed issues with attack image generation.
 
 > Miguel: .
 
@@ -350,7 +350,7 @@
 
 - Did we have any setbacks?
 
-> Esteban: .
+> Esteban: I discovered how hard can be addressing a bug origin when the project becomes more and more complex. But with time, the project starts talking by itself, I've learnt so much things thanks to that.
 
 > Miguel: .
 
@@ -376,7 +376,7 @@
 
 - Did we have any setbacks?
 
-> Esteban: .
+> Esteban: Not knowing too much about javascrypt for this specific things. But when you do the first animation, all the subsequent ones are easy peasy.
 
 > Miguel: .
 
@@ -402,7 +402,7 @@
 
 - Did we have any setbacks?
 
-> Esteban: .
+> Esteban: The final week of our second telemática project, I'm dying...
 
 > Miguel: .
 
@@ -428,7 +428,7 @@
 
 - Did we have any setbacks?
 
-> Esteban: .
+> Esteban: I wanted to die, there's so much things, this is not funny anymore. My optimism is depleted, my body can't endure the conditions in where I have to work to finish everything. I will need a long time to recover from this.
 
 > Miguel: .
 
