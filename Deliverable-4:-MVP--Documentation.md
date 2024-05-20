@@ -122,7 +122,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 - What should we continue to do (best practices)?
 
-> Esteban: Making the things funny always help, just feel free to add anything you want to the project and you will work almost endessly, because now it's not just a project, is a hobby. It becomes something more similar to a personal project than an academic one, so you will want to continue developing in your free time, because it makes you feel better!. I appreciate much more the creativity freedom than before.
+> Esteban: Making the things funny always help, just feel free to add anything you want to the project and you will work almost endlessly, because now it's not just a project, is a hobby, you are not even working, you are having fun!. It becomes something more similar to a personal project than an academic one, so you will want to continue developing in your free time, because it makes you feel better!. I appreciate much more the creativity freedom than before.
 
 > Miguel: .
 
