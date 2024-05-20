@@ -416,6 +416,8 @@
 
 > Sebastián: .
 
+![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/ffb08a18-55ba-4730-be6b-f480972e34b0)
+
 ## Week 16
 
 - What did we do last week?
