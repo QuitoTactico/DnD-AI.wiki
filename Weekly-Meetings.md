@@ -420,9 +420,9 @@
 
 - What did we do last week?
 
-> Esteban: Made the game fully playable, solved multiple bugs, upgraded AI and map generation, enhanced player creation templates, and ensured the integration of icons and animations.
+> Esteban: Made the game fully playable, solved multiple bugs, upgraded AI and map generation, enhanced player creation templates, implemented movement with WASD keys to improve gameplay, and ensured the integration of icons and animations.
 
-> Miguel: I finalized the functionality and visual aspects of player and character creation, implemented movement with WASD keys to improve gameplay, and contributed to resolving database conflicts to ensure seamless integration.
+> Miguel: I finalized the functionality and visual aspects of player creation, and contributed to resolving database conflicts to ensure seamless integration.
 
 > Sebastián: .
 
@@ -436,7 +436,7 @@
 
 - What will we do this week?
 
-> Esteban: I will try to finish all the other projects I have. This project will stress me until we make the presentation.
+> Esteban: Film and edit the video, finish the guide i am making, and add the last function: "/see inventory". I will try to finish all the other projects I have. This project will stress me until we make the final presentation.
 
 > Miguel: .
 
