@@ -284,12 +284,140 @@
 
 ![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/10e85b99-fac8-4c1d-9a5e-5c9d74e43ce0)
 
----
 
+# Deliverable 4
 
-# Template
+## Week 11
 
-## Week #
+- What did we do last week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- Did we have any setbacks?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- What will we do this week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+## Week 12
+
+- What did we do last week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- Did we have any setbacks?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- What will we do this week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+## Week 13
+
+- What did we do last week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- Did we have any setbacks?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- What will we do this week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+## Week 14
+
+- What did we do last week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- Did we have any setbacks?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- What will we do this week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+## Week 15
+
+- What did we do last week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- Did we have any setbacks?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+- What will we do this week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+## Week 16
 
 - What did we do last week?
 
