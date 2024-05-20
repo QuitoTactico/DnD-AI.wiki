@@ -428,7 +428,7 @@
 
 - Did we have any setbacks?
 
-> Esteban: I wanted to die, there's so much things, this is not funny anymore. My optimism is depleted, my body can't endure the conditions in where I have to work to finish everything. I will need a long time to recover from this.
+> Esteban: I wanted to die, there's so much things, this is not funny anymore. My optimism is depleted, my body can't endure the conditions in where I have to work to finish everything and feel secure. I will need a long time to recover from this.
 
 > Miguel: .
 
