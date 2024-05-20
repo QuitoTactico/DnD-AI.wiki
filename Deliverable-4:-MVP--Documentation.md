@@ -71,11 +71,13 @@ Yes, kinda informal, but this is very effective at attracting our main public
 
 | Comment / Observation | Possible Improvement Action | Improvement Implementation (Yes / No) |
 |-----------------------|------------------------------|--------------------------------------|
-| There are no fishes   | Adding fishes and water tiles | No yet                              |
+| There are no fishes   | Adding fishes and water tiles | Not yet                              |
 | The image generation is too slow | Using image generation in less actions | Yes             |
 | The map loading is too slow | Map creation and rendering optimization | Yes |
 | There are no optional bosses | Adding optional bosses | Yes |
 | I can't use the same player in all the campaigns | Adding that option | Not yet |
+|The game doesn't have all the things we have on our DnD sessions|Adding a way to customize and add characteristics for specific campaigns|No|
+|The game can be difficult to understand for people new on this kind of games|Adding a guide|Yes|
 
 # 5. Future Work
 
