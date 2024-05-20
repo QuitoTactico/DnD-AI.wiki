@@ -80,7 +80,22 @@ Yes, kinda informal, but this is very effective at attracting our main public
 
 ## 5.1. Future Functionalities
 
-[Additional functionalities]
+- The ability to talk with monsters and NPCs
+- Functional merchants
+- Functional blacksmiths
+- Doors that requires a key to be opened
+- Sub-maps, like sub-structures. Like inns and dungeons
+- Campaign connections with another campaigns, like a inter-dimensional portal
+- Custom weapons
+- Skills
+- Specific skills, abilities, bonuses and/or statistics related to choosing a class or race
+- Throwable objects
+- Kill counter
+- Complex and continuous campaign storytelling
+- More structures to be generated
+- Events
+- Sub-missions or secondary objectives
+- Key monsters to that objectives, like "kill this specific 4 goblins"
 
 # 6. Repository
 
@@ -130,7 +145,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 - What should we start doing (process improvements)?
 
-> Esteban: I know i need to be rigid with the things i require from others. I am not asking, I just NEED that to continue. But i could ask it in a better way, a more friendly one, that makes the person think that it's not "work", or something they don't want to do. My excessive asking for "©The Front™" made the things boring or repulsive. Also, obviously I need to take care of myself, I never thought I would leave out something as important as sleep. Not even "sleep well", sleep IN GENERAL, I am not sleeping right now!, but that's because I physically can't until I have done everything I have to do, this delivery for example. I never wanted to be the "uuh, how's going?, do you finished the thing I asked to you?, do you need help?" that asks the same thing endlessly and it's so intense, but maybe that's necessary at some point. I hope to transmit my passion with all my future teammates to make them work more, and faster, like as I said about thinking on it as a personal project, that will also upgrade their work conditions, because they are developing something they want to, and not "something Esteban told them to do". When the people doesn't fulfill my expectations about the time they need to do something, I say "jesus christ, I will do it myself then", BUT MY EXPECTATIONS ARE SO HIGH, they sleep!, they have life and self-care, they have their own projects they have to do (but me too...), so I can't expect that almost-obsessive work from everybody, I just can't do everything because of their "slowness", it's just my trust in them... They are just normal, I am the fucking freak, JUST LOOK AT ME RIGHT NOW, I SHOULD BE SLEEPING LIKE EVERYBODY ELSE. What am I doing...
+> Esteban: I know i need to be rigid with the things i require from others. I am not asking, I just NEED that to continue. But i could ask it in a better way, a more friendly one, that makes the person think that it's not "work", or something they don't want to do. My excessive asking for "©The Front™" made the things boring or repulsive. Also, obviously I need to take care of myself, I never thought I would leave out something as important as sleep. Not even "sleep well", sleep IN GENERAL, I am not sleeping right now!, but that's because I physically can't until I have done everything I have to do, this delivery for example. I never wanted to be the "uuh, how's going?, do you finished the thing I asked to you?, do you need help?" that asks the same thing endlessly and it's so intense, but maybe that's necessary at some point. I hope to transmit my passion with all my future teammates to make them work more, and faster, like as I said about thinking on it as a personal project, that will also upgrade their work conditions, because they are developing something they want to, and not "something Esteban told them to do". When the people doesn't fulfill my expectations about the time they need to do something, I say "jesus christ, I will do it myself then", BUT MY EXPECTATIONS ARE SO HIGH, they sleep!, they have lifes and self-care, they have their own projects they have to do (but me too...), so I can't expect that almost-obsessive work from everybody, I just can't do everything because of their "slowness", it's just my trust in them... They are just normal, I am the fucking freak, JUST LOOK AT ME RIGHT NOW, I SHOULD BE SLEEPING LIKE EVERYBODY ELSE. What am I doing...
 
 > Miguel: .
 
