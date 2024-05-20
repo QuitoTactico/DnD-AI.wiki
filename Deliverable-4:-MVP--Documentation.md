@@ -194,7 +194,7 @@ In any case, `the game is still playable with some (or none) of the API keys`. W
 
 https://www.youtube.com/watch?v=wstDAuMiXww
 
-[![alt text](https://img.youtube.com/vi/wstDAuMiXww/0.jpg)](https://www.youtube.com/watch?v=wstDAuMiXww)
+[![alt text](https://raw.githubusercontent.com/QuitoTactico/DnD-AI/main/static/DnD_right.png)](https://www.youtube.com/watch?v=wstDAuMiXww)
 
 # 8. Project Management
 
