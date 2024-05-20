@@ -304,7 +304,7 @@
 
 - What will we do this week?
 
-> Esteban: .
+> Esteban: I aim to finalize the campaign selection process, optimize the loading times, and integrate a new feature that allows users to customize their player profiles.
 
 > Miguel: .
 
@@ -332,7 +332,7 @@
 
 - What will we do this week?
 
-> Esteban: .
+> Esteban: This week, I will work on adding new weapon and character customization options, improving the overall UI design, and fixing any lingering bugs from the previous updates.
 
 > Miguel: .
 
@@ -358,7 +358,7 @@
 
 - What will we do this week?
 
-> Esteban: .
+> Esteban: My goal is to implement advanced combat mechanics, refine the leveling system, and test out new AI functionalities to make the gameplay more dynamic.
 
 > Miguel: .
 
@@ -384,7 +384,7 @@
 
 - What will we do this week?
 
-> Esteban: .
+> Esteban: I plan to focus on debugging and optimizing the player creation process, enhancing map generation algorithms, and preparing for a major playtest session to gather user feedback.
 
 > Miguel: .
 
@@ -410,7 +410,7 @@
 
 - What will we do this week?
 
-> Esteban: .
+> Esteban: This week, I intend to finalize all core features, conduct extensive testing to ensure stability, and begin integrating player feedback into the next set of updates.
 
 > Miguel: .
 
@@ -436,7 +436,7 @@
 
 - What will we do this week?
 
-> Esteban: .
+> Esteban: I will try to finish all the other projects I have. This project will stress me until we make the presentation.
 
 > Miguel: .
 
