@@ -113,6 +113,8 @@ Yes, kinda informal, but this is very effective at attracting our main public
 - Potions to cure this effects or states 
 - More damage types
 - Adding Evade, Constitution, Recursiveness, Luck, Charisma and Wisdom to the statisics
+- Player VS Player fights
+- Post-game stats and achievements interface, to see the summary of the campaign and every player
 
 But guess what, even with so much non-implemented functionalities, we developed a very complete and nice game experience, and this future functionalities are relatively easy to implement with the things we have already, that's great!, isn't?
 
