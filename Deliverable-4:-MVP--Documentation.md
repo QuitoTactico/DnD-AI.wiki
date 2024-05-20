@@ -122,7 +122,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 - What should we continue to do (best practices)?
 
-> Esteban: .
+> Esteban: Making the things funny always help, just feel free to add anything you want to the project and you will work almost endessly, because now it's not just a project, is a hobby. It becomes something more similar to a personal project than an academic one, so you will want to continue developing in your free time, because it makes you feel better!. I appreciate much more the creativity freedom than before.
 
 > Miguel: .
 
@@ -130,7 +130,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 - What should we start doing (process improvements)?
 
-> Esteban: .
+> Esteban: I know i need to be rigid with the things i require from others. I am not asking, I just NEED that to continue. But i could ask it in a better way, a more friendly one, that makes the person think that it's not "work", or something they don't want to do. My excessive asking for "©The Front™" made the things boring or repulsive. Also, obviously I need to take care of myself, I never thought I would leave out something as important as sleep. Not even "sleep well", sleep IN GENERAL, I am not sleeping right now!, but that's because I physically can't until I have done everything I have to do, this delivery for example. 
 
 > Miguel: .
 
@@ -138,7 +138,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 - What should we stop doing (process problems and bottlenecks)?
 
-> Esteban: .
+> Esteban: Get my team used to needing to be told what to do. That generated so much bottlenecks, and getting up to date at the project became difficult for them. I just made so much things without showing them to my team, I told them, but I didn't show it. This could make it difficult to understand the current status and needs of the project. There's so much things i need to upgrade in myself and in my behavior with my next teammates, I just hope to not be in this conditions again in my life.
 
 > Miguel: .
 
