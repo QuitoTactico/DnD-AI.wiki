@@ -126,7 +126,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: Having a lot of passion for the project and making feedback between ourselves.
 
 - What should we start doing (process improvements)?
 
@@ -134,7 +134,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: Having a better distribution of the workload and requirements. (I feel a little bad because Esteban made a lot)
 
 - What should we stop doing (process problems and bottlenecks)?
 
@@ -142,7 +142,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: I think we have made everything great, the only thing I say we should improve is making the weekly reunions more organized.
 
 # 9. Sprint Review
 
