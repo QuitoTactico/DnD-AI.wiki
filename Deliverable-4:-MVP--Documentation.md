@@ -73,10 +73,11 @@ Yes, kinda informal, but this is very effective at attracting our main public
 |-----------------------|------------------------------|--------------------------------------|
 | There are no fishes   | Adding fishes and water tiles | No yet                              |
 | The image generation is too slow | Using image generation in less actions | Yes             |
+| The map loading is too slow | Map creation and rendering optimization | Yes |
+| There are no optional bosses | Adding optional bosses | Yes |
+| I can't use the same player in all the campaigns | Adding that option | Not yet |
 
 # 5. Future Work
-
-[//]: # "Indicate what additional functionalities could be included in the future in the proposed solution."
 
 ## 5.1. Future Functionalities
 
@@ -103,12 +104,13 @@ Yes, kinda informal, but this is very effective at attracting our main public
 - More items
 - Item crafts
 - Horses, cars, subways, speed upgrades, or a faster way to travel than the developed random portals
+- Ability to use the same character on another campaign if you want to
+- Account system, only you can use your character
+- Voice recognition to play by just talking (faster and with better quality than our past tries)
 
 But guess what, even with so much non-implemented functionalities, we developed a very complete and nice game experience, that's great, isn't?
 
 # 6. Repository
-
-[//]: # "In GitHub or AzureDevOps should be the repository with the commits of each of the members. In addition, each commit must have descriptive and clear comments (indicating which requirement is being developed)."
 
 ## 6.1. Repository Link
 
@@ -116,13 +118,36 @@ https://github.com/QuitoTactico/DnD-AI/
 
 ### 6.1.1. README
 
-[//]: # "- The libraries that must be installed before running the program. The commands (with their respective parameters, if required) to install the libraries."
-[//]: # "- The commands (with their respective parameters, if required) to run the program."
-
 - Libraries Required:
-  - [List of libraries and installation commands]
+
+This libraries are also written in requirements.txt
+```
+django
+pillow
+django-extensions
+pydotplus
+faker
+bokeh
+openai
+langchain
+langchain_openai
+google-generativeai
+numpy
+python-dotenv
+requests
+```
+
+Use this to install the libraries, execute it on the root folder of the project
+```
+pip install -r "requirements.txt"
+```
+
 - Commands to Run the Program:
-  - [Command to run the program]
+
+```
+python manage.py runserver   # on windows
+python3 manage.py runserver  # on linux
+```
 
 # 7. Video
 
