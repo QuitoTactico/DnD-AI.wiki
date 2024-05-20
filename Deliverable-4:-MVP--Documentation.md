@@ -96,6 +96,15 @@ Yes, kinda informal, but this is very effective at attracting our main public
 - Events
 - Sub-missions or secondary objectives
 - Key monsters to that objectives, like "kill this specific 4 goblins"
+- Monsters and Bosses generation after the campaign is completed, "after-game" or "game +"
+- Dynamic or adaptative difficulty
+- Ability to share things from your inventory with the other players
+- Inventory interface
+- More items
+- Item crafts
+- Horses, cars, subways, speed upgrades, or a faster way to travel than the developed random portals
+
+But guess what, even with so much non-implemented functionalities, we developed a very complete and nice game experience, that's great, isn't?
 
 # 6. Repository
 
