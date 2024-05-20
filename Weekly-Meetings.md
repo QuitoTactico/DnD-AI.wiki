@@ -288,7 +288,7 @@
 
 - What did we do last week?
 
-> Esteban: .
+> Esteban: Created the "about" and "guide" pages, implemented a sticky footer, and designed a header template, while learning JavaScript and ensuring the default scrolling of the history to the bottom.
 
 > Miguel: .
 
@@ -316,9 +316,9 @@
 
 - What did we do last week?
 
-> Esteban: .
+> Esteban: Developed new views for player and campaign selection, implemented the campaign model, integrated campaign handling into various functions, and fixed issues with blank prompt inputs.
 
-> Miguel: .
+> Miguel: I noted that my PC died, committed the related changes, and ensured that the work could continue despite the technical issues.
 
 > Sebastián: .
 
@@ -342,7 +342,7 @@
 
 - What did we do last week?
 
-> Esteban: .
+> Esteban: Finalized player selection, upgraded the campaign selection process, improved the loading function, and addressed issues with attack image generation.
 
 > Miguel: .
 
@@ -368,9 +368,9 @@
 
 - What did we do last week?
 
-> Esteban: .
+> Esteban: Completed the game interface, added a functional experience bar, implemented a blinking HP feature for low health, enhanced UI elements with hover effects, and improved overall page designs.
 
-> Miguel: .
+> Miguel: I developed the front end for campaign creation, enhancing the overall user experience, and making the campaign creation process more intuitive and visually appealing.
 
 > Sebastián: .
 
@@ -394,9 +394,35 @@
 
 - What did we do last week?
 
+> Esteban: Fixed various bugs in player creation, improved map generation with visual range and borders, and started the implementation of automatic boss generation.
+
+> Miguel: I improved the player creation functionality by committing various updates, integrating changes to ensure a smoother process, and addressing any bugs that arose.
+
+> Sebastián: .
+
+- Did we have any setbacks?
+
 > Esteban: .
 
 > Miguel: .
+
+> Sebastián: .
+
+- What will we do this week?
+
+> Esteban: .
+
+> Miguel: .
+
+> Sebastián: .
+
+## Week 16
+
+- What did we do last week?
+
+> Esteban: Made the game fully playable, solved multiple bugs, upgraded AI and map generation, enhanced player creation templates, and ensured the integration of icons and animations.
+
+> Miguel: I finalized the functionality and visual aspects of player and character creation, implemented movement with WASD keys to improve gameplay, and contributed to resolving database conflicts to ensure seamless integration.
 
 > Sebastián: .
 
