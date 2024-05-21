@@ -83,7 +83,7 @@ Yes, kinda informal, but this is very effective at attracting our main public
 
 ## 5.1. Future Functionalities
 
-- The ability to talk with monsters and NPCs
+- The ability to talk with NPCs and another player's character
 - Functional merchants
 - Functional blacksmiths
 - Doors that requires a key to be opened
