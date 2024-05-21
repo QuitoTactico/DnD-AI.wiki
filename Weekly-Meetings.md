@@ -210,7 +210,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: We did the third presentation for the project and assigned tasks.
 
 - Did we have any setbacks?
 
@@ -218,7 +218,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: Telematica indeed.
 
 - What will we do this week?
 
@@ -226,7 +226,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: Me neither, Telematica consumes so much time.
 
 ![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/05b7887d-d522-4c5e-aa51-11e438f27348)
 
@@ -264,7 +264,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: I helped with the icon selection and with the color palette
 
 - Did we have any setbacks?
 
@@ -272,7 +272,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: There were a lot of icons to choose from
 
 - What will we do this week?
 
@@ -280,7 +280,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: This week I will work on the home screen and the overlay for loading screens.
 
 ![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/10e85b99-fac8-4c1d-9a5e-5c9d74e43ce0)
 
@@ -292,7 +292,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: I made the home screen and implemented the overlay for loading screens such as when creating new campaigns.
 
 - Did we have any setbacks?
 
@@ -300,7 +300,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: Yeah, the overlay worked fine at home but the other day it didn't wanted to work anymore ;-;
 
 - What will we do this week?
 
@@ -308,7 +308,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: We will make the third presentation and assign some tasks.
 
 # Deliverable 4
 
@@ -320,7 +320,7 @@
 
 > Miguel: I noted that my PC died, committed the related changes, and ensured that the work could continue despite the technical issues.
 
-> Sebastián: .
+> Sebastián: Last week we made the presentation.
 
 - Did we have any setbacks?
 
@@ -328,7 +328,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: Not really
 
 - What will we do this week?
 
@@ -336,7 +336,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: I will help doing some testing and giving feedback.
 
 ## Week 13
 
@@ -346,7 +346,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: 
 
 - Did we have any setbacks?
 
@@ -362,7 +362,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: I will start preparing for the next sprint and think how to implement the player creation.
 
 ## Week 14
 
@@ -372,7 +372,7 @@
 
 > Miguel: I developed the front end for campaign creation, enhancing the overall user experience, and making the campaign creation process more intuitive and visually appealing.
 
-> Sebastián: .
+> Sebastián: Last week I simply made brainstorm with my colleagues to define some aspects.
 
 - Did we have any setbacks?
 
@@ -380,7 +380,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: Not really.
 
 - What will we do this week?
 
@@ -388,7 +388,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: I plan on testing the game entirely to give feedback to Esteban.
 
 ## Week 15
 
@@ -398,7 +398,7 @@
 
 > Miguel: I improved the player creation functionality by committing various updates, integrating changes to ensure a smoother process, and addressing any bugs that arose.
 
-> Sebastián: .
+> Sebastián: Last week I really didn't work a lot on the project.
 
 - Did we have any setbacks?
 
@@ -406,7 +406,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: Yeah, the other projects of other subjects (Telemática), consumed us a lot of time and effort.
 
 - What will we do this week?
 
@@ -414,7 +414,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: I will work on the derivable document and make the infographic.
 
 ![image](https://github.com/QuitoTactico/DnD-AI/assets/99926526/ffb08a18-55ba-4730-be6b-f480972e34b0)
 
@@ -426,7 +426,7 @@
 
 > Miguel: I finalized the functionality and visual aspects of player creation, and contributed to resolving database conflicts to ensure seamless integration.
 
-> Sebastián: .
+> Sebastián: Last week I made the infographic and tested the page functionality.
 
 - Did we have any setbacks?
 
@@ -434,7 +434,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: I had a problem with the API file because Esteban changed its name and I didn't realize that, as the API file is in the git ignore file, it didn't change in the commits. So I had a different name on the API.
 
 - What will we do this week?
 
@@ -442,4 +442,4 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: This week we will film the video and make the final presentation. Also I will say the pitch.
