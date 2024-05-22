@@ -192,7 +192,11 @@ In any case, `the game is still playable with some (or none) of the API keys`. W
 
 ## 7.1. Video Link
 
+Pitch, problem and solution, review 1
 https://www.youtube.com/watch?v=wstDAuMiXww
+
+Review 2
+https://www.youtube.com/watch?v=GX2EiZJsDOU
 
 [![alt text](https://raw.githubusercontent.com/QuitoTactico/DnD-AI/main/static/DnD_right.png)](https://www.youtube.com/watch?v=wstDAuMiXww)
 
