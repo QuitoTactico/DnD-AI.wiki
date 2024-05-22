@@ -326,7 +326,7 @@
 
 > Esteban: Not really, I enjoyed this week
 
-> Miguel: .
+> Miguel: The charger of my pc died so i could not work with it.
 
 > Sebastián: Not really
 
@@ -334,7 +334,7 @@
 
 > Esteban: This week, I will work on adding new weapon and character customization options, improving the overall UI design, and fixing any lingering bugs from the previous updates.
 
-> Miguel: .
+> Miguel: Continue working with Replit doing the front.
 
 > Sebastián: I will help doing some testing and giving feedback.
 
@@ -344,7 +344,7 @@
 
 > Esteban: I completed player selection, upgraded the campaign selection process, improved the loading function, and addressed issues with attack image generation.
 
-> Miguel: .
+> Miguel: I completed the camping selection front end and send it to Esteban.
 
 > Sebastián: I helped Esteban with some feedback and fixing the overlay.
 
@@ -352,7 +352,7 @@
 
 > Esteban: I discovered how hard can be addressing a bug origin when the project becomes more and more complex. But with time, the project starts talking by itself, I've learnt so much things thanks to that.
 
-> Miguel: .
+> Miguel: My charger was still broken.
 
 > Sebastián: Not really.
 
@@ -360,7 +360,7 @@
 
 > Esteban: My goal is to implement advanced combat mechanics, refine the leveling system, and test out new AI functionalities to make the gameplay more dynamic.
 
-> Miguel: .
+> Miguel: Start working in campaign creation.
 
 > Sebastián: I will start preparing for the next sprint and think how to implement the player creation.
 
@@ -378,7 +378,7 @@
 
 > Esteban: Not knowing too much about javascrypt for this specific things. But when you do the first animation, all the subsequent ones are easy peasy.
 
-> Miguel: .
+> Miguel: No my charger was repair.
 
 > Sebastián: Not really.
 
@@ -386,7 +386,7 @@
 
 > Esteban: I plan to focus on debugging and optimizing the player creation process, enhancing map generation algorithms, and preparing for a major playtest session to gather user feedback.
 
-> Miguel: .
+> Miguel: Start the front for player creation.
 
 > Sebastián: I plan on testing the game entirely to give feedback to Esteban.
 
@@ -404,7 +404,7 @@
 
 > Esteban: The final week of our second telemática project, I'm dying...
 
-> Miguel: .
+> Miguel: The project of telematica took a lot of time.
 
 > Sebastián: Yeah, the other projects of other subjects (Telemática), consumed us a lot of time and effort.
 
@@ -412,7 +412,7 @@
 
 > Esteban: This week, I intend to finalize all core features, conduct extensive testing to ensure stability, and begin integrating player feedback into the next set of updates.
 
-> Miguel: .
+> Miguel: Finish player creation visuals and functionalities with js.
 
 > Sebastián: I will work on the derivable document and make the infographic.
 
@@ -432,7 +432,7 @@
 
 > Esteban: I wanted to die, there's so much things, this is not funny anymore. My optimism is depleted, my body can't endure the conditions in where I have to work to finish everything and feel secure. I will need a long time to recover from this.
 
-> Miguel: .
+> Miguel: Problems with js because of the many ways to solve the problem but it was not that much.
 
 > Sebastián: I had a problem with the API file because Esteban changed its name and I didn't realize that, as the API file is in the git ignore file, it didn't change in the commits. So I had a different name on the API.
 
@@ -440,6 +440,6 @@
 
 > Esteban: Film and edit the video, finish the guide i am making, and add the last function: "/see inventory". I will try to finish all the other projects I have. This project will stress me until we make the final presentation.
 
-> Miguel: .
+> Miguel: Film the video and finish the presentation.
 
 > Sebastián: This week we will film the video and make the final presentation. Also I will say the pitch.
