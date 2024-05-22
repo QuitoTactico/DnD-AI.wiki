@@ -346,7 +346,7 @@
 
 > Miguel: .
 
-> Sebastián: 
+> Sebastián: I helped Esteban with some feedback and fixing the overlay.
 
 - Did we have any setbacks?
 
@@ -354,7 +354,7 @@
 
 > Miguel: .
 
-> Sebastián: .
+> Sebastián: Not really.
 
 - What will we do this week?
 
