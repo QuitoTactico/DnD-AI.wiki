@@ -236,7 +236,7 @@
 
 > Esteban: TOO MANY FUNCTIONS, The vacations were great, I progressed too much!, I added this: 8 Tiles to the map with different textures, a new class called Entity that gives herency to Charater and Monster, and a command executer with 5 functions: /move, /attack, /take, /equip and /use
 
-> Miguel: .
+> Miguel: I spend my vactations working in telematica since i am with esteban so we split some work.
 
 > Sebastián: .
 
@@ -244,7 +244,7 @@
 
 > Esteban: Not really. Like I said, the vacations were great
 
-> Miguel: .
+> Miguel: Not really, telematica a bit but the project went smooth.
 
 > Sebastián: .
 
@@ -252,7 +252,7 @@
 
 > Esteban: Adding a new function to use the level up options for player statistics and weapon statistics
 
-> Miguel: .
+> Miguel: Work in unfinished things.
 
 > Sebastián: .
 
@@ -262,7 +262,7 @@
 
 > Esteban: We generated some icons and showed them to my friends, so they could choose and give us feedback. Also defined the color palette of the project. Oh, I forgot, we also did some retrospective with the project management team, you should see that!, was a great retrospective, take this: https://padlet.com/scorreah1/retrospectiva-ekqhm1epdaxa0bxx 
 
-> Miguel: .
+> Miguel: Started working in player selection.
 
 > Sebastián: I helped with the icon selection and with the color palette
 
@@ -270,7 +270,7 @@
 
 > Esteban: TELEMÁTICA, AAAAAAAAAGH, I'm so stressed
 
-> Miguel: .
+> Miguel: Finishing the assignment for telematica.
 
 > Sebastián: There were a lot of icons to choose from
 
@@ -278,7 +278,7 @@
 
 > Esteban: I think I won't be able to do anything, this time for real.
 
-> Miguel: .
+> Miguel: plan the other views with the team.
 
 > Sebastián: This week I will work on the home screen and the overlay for loading screens.
 
@@ -290,7 +290,7 @@
 
 > Esteban: Created the "about" and "guide" pages, implemented a sticky footer, and designed a header template, while learning JavaScript and ensuring the default scrolling of the history to the bottom.
 
-> Miguel: .
+> Miguel: Planed the view for campaign selection, campaign creation, and player creation.
 
 > Sebastián: I made the home screen and implemented the overlay for loading screens such as when creating new campaigns.
 
@@ -298,7 +298,7 @@
 
 > Esteban: Telemática.
 
-> Miguel: .
+> Miguel: Telematica as usual.
 
 > Sebastián: Yeah, the overlay worked fine at home but the other day it didn't wanted to work anymore ;-;
 
