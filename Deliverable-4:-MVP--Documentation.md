@@ -216,7 +216,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Esteban: Making the things funny always help, just feel free to add anything you want to the project and you will work almost endlessly, because now it's not just a project, is a hobby, you are not even working, you are having fun!. It becomes something more similar to a personal project than an academic one, so you will want to continue developing in your free time, because it makes you feel better!. I appreciate much more the creativity freedom than before.
 
-> Miguel: i want to improve many functionalities in the front so we can have asynchronous code to call the APIs, make the map from scratch so it can be calculated in the front and not in the back, giving the game a more appealing look, make a dice roll when you are playing, calculate more thing in the front with js like damage and other things.
+> Miguel: Continue doing more js in the front so the app can be faster and more interactive.
 
 > Sebastián: Having a lot of passion for the project and making feedback between ourselves.
 
@@ -224,7 +224,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Esteban: I know i need to be rigid with the things i require from others. I am not asking, I just NEED that to continue. But i could ask it in a better way, a more friendly one, that makes the person think that it's not "work", or something they don't want to do. My excessive asking for "©The Front™" made the things boring or repulsive. Also, obviously I need to take care of myself, I never thought I would leave out something as important as sleep. Not even "sleep well", sleep IN GENERAL, I am not sleeping right now!, but that's because I physically can't until I have done everything I have to do, this delivery for example. I never wanted to be the "uuh, how's going?, do you finished the thing I asked to you?, do you need help?" that asks the same thing endlessly and it's so intense, but maybe that's necessary at some point. I hope to transmit my passion with all my future teammates to make them work more, and faster, like as I said about thinking on it as a personal project, that will also upgrade their work conditions, because they are developing something they want to, and not "something Esteban told them to do". When the people doesn't fulfill my expectations about the time they need to do something, I say "jesus christ, I will do it myself then", BUT MY EXPECTATIONS ARE SO HIGH, they sleep!, they have lifes and self-care, they have their own projects they have to do (but me too...), so I can't expect that almost-obsessive work from everybody, I just can't do everything because of their "slowness", it's just my trust in them... They are just normal, I am the fucking freak, JUST LOOK AT ME RIGHT NOW, I SHOULD BE SLEEPING LIKE EVERYBODY ELSE. What am I doing...
 
-> Miguel: .
+> Miguel: i want to improve many functionalities in the front so we can have asynchronous code to call the APIs, make the map from scratch so it can be calculated in the front and not in the back, giving the game a more appealing look, make a dice roll when you are playing, calculate more thing in the front with js like damage and other things.
 
 > Sebastián: Having a better distribution of the workload and requirements. (I feel a little bad because Esteban made a lot)
 
@@ -232,7 +232,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Esteban: Get my team used to needing to be told what to do. That created so much bottlenecks, and getting up to date at the project became difficult for them. I just made so much things without showing them to my team, I told them, but I didn't show it. This could make it difficult to understand the current status and needs of the project. All this "game thing" was my idea, I wanted something to share with my childhood friends, I fell sorry for put my teammates in this situation, making them to help me with my personal goals and not thinking on the things they really wanted to do. There's so much things i need to upgrade in myself and in my behavior with my next teammates, I just hope to not be in this conditions again in my life.
 
-> Miguel: .
+> Miguel: Spend more time, but that depends on the other subjects, so I think in vacations we will invest more time.
 
 > Sebastián: I think we have made everything great, the only thing I say we should improve is making the weekly reunions more organized.
 
