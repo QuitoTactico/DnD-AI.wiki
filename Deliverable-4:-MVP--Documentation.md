@@ -232,7 +232,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Esteban: Get my team used to needing to be told what to do. That created so much bottlenecks, and getting up to date at the project became difficult for them. I just made so much things without showing them to my team, I told them, but I didn't show it. This could make it difficult to understand the current status and needs of the project. All this "game thing" was my idea, I wanted something to share with my childhood friends, I fell sorry for put my teammates in this situation, making them to help me with my personal goals and not thinking on the things they really wanted to do. There's so much things i need to upgrade in myself and in my behavior with my next teammates, I just hope to not be in this conditions again in my life.
 
-> Miguel: Spend more time, but that depends on the other subjects, so I think in vacations we will invest more time.
+> Miguel: Not spending enough time, but that depends on the other subjects, so I think in vacations we will invest more time.
 
 > Sebastián: I think we have made everything great, the only thing I say we should improve is making the weekly reunions more organized.
 
