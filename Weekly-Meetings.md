@@ -208,7 +208,7 @@
 
 > Esteban: Added treasures and new icons, the treasures show their information at mouse hover too. And of course we had the third workshop.
 
-> Miguel: .
+> Miguel: Could not work because of telematica.
 
 > Sebastián: We did the third presentation for the project and assigned tasks.
 
@@ -216,7 +216,7 @@
 
 > Esteban: Telemática project :(
 
-> Miguel: .
+> Miguel: Telematica as well.
 
 > Sebastián: Telematica indeed.
 
@@ -224,7 +224,7 @@
 
 > Esteban: Who knows, I think I will not be able to progress too much in the project
 
-> Miguel: .
+> Miguel: Try to finish front and see if we create more views.
 
 > Sebastián: Me neither, Telematica consumes so much time.
 
@@ -306,7 +306,7 @@
 
 > Esteban: I aim to finalize the campaign selection process, optimize the loading times, and integrate a new feature that allows users to customize their player profiles.
 
-> Miguel: .
+> Miguel: Implemented the view for campaign selection organizing it and giving re look.
 
 > Sebastián: We will make the third presentation and assign some tasks.
 
