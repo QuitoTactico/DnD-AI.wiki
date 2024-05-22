@@ -216,7 +216,7 @@ https://github.com/QuitoTactico/DnD-AI/wiki/Weekly-Meetings
 
 > Esteban: Making the things funny always help, just feel free to add anything you want to the project and you will work almost endlessly, because now it's not just a project, is a hobby, you are not even working, you are having fun!. It becomes something more similar to a personal project than an academic one, so you will want to continue developing in your free time, because it makes you feel better!. I appreciate much more the creativity freedom than before.
 
-> Miguel: .
+> Miguel: i want to improve many functionalities in the front so we can have asynchronous code to call the APIs, make the map from scratch so it can be calculated in the front and not in the back, giving the game a more appealing look, make a dice roll when you are playing, calculate more thing in the front with js like damage and other things.
 
 > Sebastián: Having a lot of passion for the project and making feedback between ourselves.
 
