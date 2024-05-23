@@ -238,7 +238,7 @@
 
 > Miguel: I spend my vactations working in telematica since i am with esteban so we split some work.
 
-> Sebastián: .
+> Sebastián: I also worked on Telematica and rested a little bit on vacations. So I didn't really work on the project.
 
 - Did we have any setbacks?
 
@@ -246,7 +246,7 @@
 
 > Miguel: Not really, telematica a bit but the project went smooth.
 
-> Sebastián: .
+> Sebastián: Not really.
 
 - What will we do this week?
 
@@ -254,7 +254,7 @@
 
 > Miguel: Work in unfinished things.
 
-> Sebastián: .
+> Sebastián: I will do some testing and help with the other views of the page.
 
 ## Week 10
 
@@ -272,7 +272,7 @@
 
 > Miguel: Finishing the assignment for telematica.
 
-> Sebastián: There were a lot of icons to choose from
+> Sebastián: There were a lot of icons to choose from.
 
 - What will we do this week?
 
